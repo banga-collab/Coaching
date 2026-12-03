@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moov'Up Coach</title>
+<title>Gymora Coach</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
 :root{
-  --blue:#1A6D8E; --blue-d:#12506a; --blue-l:#e6f1f5;
-  --orange:#E8782A; --orange-l:#fdf0e6;
+  --blue:#7048e8; --blue-d:#12506a; --blue-l:#e6f1f5;
+  --orange:#8cc61d; --orange-l:#fdf0e6;
   --ink:#1d2730; --muted:#6b7680; --line:#e4e8ec; --bg:#f5f7f9; --card:#fff;
   --ok:#2e9e6a; --warn:#d9a21b; --bad:#d04a3a;
 }
@@ -134,9 +134,9 @@ input[type=range]{padding:0;accent-color:var(--orange)}
 <body>
 <div class="app">
   <aside class="side">
-    <div class="logo"><img src="logo.png" alt="Complexe Moov'Up Sports"></div>
+    <div class="logo"><img src="logo.png" alt="Gymora Fitness Club"></div>
     <nav class="nav" id="nav"></nav>
-    <div class="me"><div class="av o">CA</div><div><b>Coach Admin</b><small>Moov'Up Sports Agadir</small></div></div>
+    <div class="me"><div class="av o">CA</div><div><b>Coach Admin</b><small>Gymora Fitness Club Agadir</small></div></div>
   </aside>
   <main id="main"></main>
 </div>
@@ -362,7 +362,7 @@ function vBilan(){
 
 /* ---------- CHARTS ---------- */
 Chart.defaults.font.family='Inter'; Chart.defaults.color='#6b7680';
-const BLUE='#1A6D8E', OR='#E8782A';
+const BLUE='#7048e8', OR='#8cc61d';
 function line(id,sets,opts={}){const el=document.getElementById(id);if(!el)return;
   charts.push(new Chart(el,{type:'line',data:{labels:MONTHS,datasets:sets.map(s=>({tension:.35,pointRadius:4,borderWidth:2.5,spanGaps:true,...s,data:s.data.map(v=>v||null)}))},
   options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{usePointStyle:true,boxWidth:8}}},scales:{x:{grid:{display:false}},y:{grid:{color:'#eef1f3'}},...opts.scales}}}))}

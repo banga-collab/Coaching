@@ -21,12 +21,12 @@ export const DEMO_COACH2 = "00000000-0000-4000-8000-000000000005";
 
 /** Comptes de démonstration (données fictives, mode démo uniquement) */
 export const DEMO_ACCOUNTS = [
-  { email: "admin@moovup.ma", password: "moovup2026", userId: DEMO_ADMIN, label: "Administrateur", name: "Yassine Moov'Up", space: "Espace coach + espace admin" },
-  { email: "rachid@moovup.ma", password: "head2026", userId: DEMO_HEAD, label: "Head coach", name: "Rachid Amrani", space: "Planning de l'équipe" },
-  { email: "sara@moovup.ma", password: "coach2026", userId: DEMO_COACH, label: "Coach", name: "Sara El Idrissi", space: "Espace coach" },
+  { email: "admin@gymora.app", password: "gymora2026", userId: DEMO_ADMIN, label: "Administrateur", name: "Yassine Alaoui", space: "Espace coach + espace admin" },
+  { email: "rachid@gymora.app", password: "head2026", userId: DEMO_HEAD, label: "Head coach", name: "Rachid Amrani", space: "Planning de l'équipe" },
+  { email: "sara@gymora.app", password: "coach2026", userId: DEMO_COACH, label: "Coach", name: "Sara El Idrissi", space: "Espace coach" },
   { email: "karim@example.com", password: "adherent2026", userId: DEMO_CLIENT_USER, label: "Adhérent", name: "Karim El Amrani", space: "Espace adhérent" },
-  { email: "imane@example.com", password: "lady2026", userId: "00000000-0000-4000-8000-000000000007", label: "Adhérente Lady", name: "Imane Chraibi", space: "Espace adhérente (Moov'Up Lady)" },
-  { email: "houda@moovup.ma", password: "lady2026", userId: "00000000-0000-4000-8000-000000000006", label: "Coach Lady", name: "Houda Benali", space: "Espace coach (Moov'Up Lady)" },
+  { email: "imane@example.com", password: "lady2026", userId: "00000000-0000-4000-8000-000000000007", label: "Adhérente Lady", name: "Imane Chraibi", space: "Espace adhérente (Gymora Lady)" },
+  { email: "houda@gymora.app", password: "lady2026", userId: "00000000-0000-4000-8000-000000000006", label: "Coach Lady", name: "Houda Benali", space: "Espace coach (Gymora Lady)" },
 ];
 
 type Row = Record<string, any>;
@@ -51,10 +51,10 @@ function seed(): DB {
   seq = 100;
   const coach2 = "00000000-0000-4000-8000-000000000003";
   const profiles = [
-    { id: DEMO_ADMIN, full_name: "Yassine Moov'Up", email: "admin@moovup.ma", role: "admin", created_at: day(-200), phone: "06 61 00 00 01", active: true, coach_pct: 0, sales_pct: 0, specialties: ["Musculation", "Perte de poids"] },
-    { id: DEMO_HEAD, full_name: "Rachid Amrani", email: "rachid@moovup.ma", role: "head_coach", created_at: day(-190), phone: "06 61 00 00 04", active: true, coach_pct: 45, sales_pct: 10, specialties: ["Préparation physique", "Musculation"] },
-    { id: coach2, full_name: "Sara El Idrissi", email: "sara@moovup.ma", role: "coach", created_at: day(-150), phone: "06 61 00 00 03", active: true, coach_pct: 40, sales_pct: 10, specialties: ["Mobilité", "Remise en forme", "Pilates"] },
-    { id: DEMO_COACH2, full_name: "Anas Ouazzani", email: "anas@moovup.ma", role: "coach", created_at: day(-90), phone: "06 61 00 00 05", active: true, coach_pct: 35, sales_pct: 8, specialties: ["Cardio / HIIT", "Boxe"] },
+    { id: DEMO_ADMIN, full_name: "Yassine Alaoui", email: "admin@gymora.app", role: "admin", created_at: day(-200), phone: "06 61 00 00 01", active: true, coach_pct: 0, sales_pct: 0, specialties: ["Musculation", "Perte de poids"] },
+    { id: DEMO_HEAD, full_name: "Rachid Amrani", email: "rachid@gymora.app", role: "head_coach", created_at: day(-190), phone: "06 61 00 00 04", active: true, coach_pct: 45, sales_pct: 10, specialties: ["Préparation physique", "Musculation"] },
+    { id: coach2, full_name: "Sara El Idrissi", email: "sara@gymora.app", role: "coach", created_at: day(-150), phone: "06 61 00 00 03", active: true, coach_pct: 40, sales_pct: 10, specialties: ["Mobilité", "Remise en forme", "Pilates"] },
+    { id: DEMO_COACH2, full_name: "Anas Ouazzani", email: "anas@gymora.app", role: "coach", created_at: day(-90), phone: "06 61 00 00 05", active: true, coach_pct: 35, sales_pct: 8, specialties: ["Cardio / HIIT", "Boxe"] },
     { id: DEMO_CLIENT_USER, full_name: "Karim El Amrani", email: "karim@example.com", role: "client", created_at: day(-160) },
     { id: uid(), full_name: "Hamza Berrada", email: "hamza@example.com", role: "client", created_at: day(-3) },
   ];
@@ -234,10 +234,29 @@ function seed(): DB {
   return all;
 }
 
-const g = globalThis as unknown as { __moovupDemoV11?: DB };
+const g = globalThis as unknown as { __gymoraDemoV11?: DB };
 export function demoDb(): DB {
-  if (!g.__moovupDemoV11) g.__moovupDemoV11 = seed();
-  return g.__moovupDemoV11;
+  if (!g.__gymoraDemoV11) g.__gymoraDemoV11 = seed();
+  return g.__gymoraDemoV11;
+}
+
+/* ---------- Mises à jour en direct (démo) ----------
+ * Chaque écriture sur une table suivie incrémente un compteur ; les écrans ouverts
+ * l'interrogent (/api/live) et se rafraîchissent quand il change.
+ */
+export const LIVE_TABLES = ["sessions", "booking_requests", "class_bookings", "group_classes", "notifications"];
+export type LiveEvent = { v: number; table: string; op: "insert" | "update" | "delete"; by: string | null; at: number };
+const gl = globalThis as unknown as { __gymoraLive?: { v: number; events: LiveEvent[] } };
+export function demoLive() {
+  if (!gl.__gymoraLive) gl.__gymoraLive = { v: 1, events: [] };
+  return gl.__gymoraLive;
+}
+function liveBump(table: string, op: LiveEvent["op"], by: string | null) {
+  if (!LIVE_TABLES.includes(table)) return;
+  const live = demoLive();
+  live.v += 1;
+  live.events.push({ v: live.v, table, op, by, at: Date.now() });
+  if (live.events.length > 200) live.events.splice(0, live.events.length - 200);
 }
 
 /* ---------- Faux constructeur de requêtes ---------- */
@@ -253,7 +272,7 @@ class Query implements PromiseLike<any> {
   private head = false;
   private wantRows = false;
 
-  constructor(private table: string) {}
+  constructor(private table: string, private by: string | null = null) {}
 
   select(_cols?: string, opts?: { count?: string; head?: boolean }) {
     if (this.mode !== "select") this.wantRows = true;
@@ -307,17 +326,20 @@ class Query implements PromiseLike<any> {
         ...r,
       }));
       tbl.push(...rows);
+      if (rows.length) liveBump(this.table, "insert", this.by);
       return this.shape(rows);
     }
     if (this.mode === "update") {
       const rows = tbl.filter(match);
       rows.forEach((r) => Object.assign(r, this.payload));
+      if (rows.length) liveBump(this.table, "update", this.by);
       return this.shape(rows);
     }
     if (this.mode === "delete") {
       const keep = tbl.filter((r) => !match(r));
       const removed = tbl.length - keep.length;
       db[this.table] = keep;
+      if (removed) liveBump(this.table, "delete", this.by);
       if (this.table === "clients") {
         const ids = new Set(tbl.filter(match).map((r) => r.id));
         for (const t of ["sessions", "measurements", "health_checks"]) db[t] = db[t]!.filter((r) => !ids.has(r.client_id));
@@ -353,9 +375,9 @@ class Query implements PromiseLike<any> {
 
 export function demoClient(userId: string | null) {
   return {
-    from: (table: string) => new Query(table),
+    from: (table: string) => new Query(table, userId),
     auth: {
-      getUser: async () => ({ data: { user: userId ? { id: userId, email: "demo@moovup.ma" } : null }, error: null }),
+      getUser: async () => ({ data: { user: userId ? { id: userId, email: "demo@gymora.app" } : null }, error: null }),
       signOut: async () => ({ error: null }),
       signInWithPassword: async () => ({ error: null }),
       signUp: async () => ({ data: { session: {} }, error: null }),

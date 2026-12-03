@@ -72,7 +72,7 @@ export default async function AvailabilityPage({ searchParams }: { searchParams:
 
       <div className="grid gap-5 lg:grid-cols-[1fr_320px]">
         <Card className="overflow-hidden">
-          <CardHeader title="Semaine type" subtitle="Heure d'Agadir · clique sur × pour retirer un créneau" icon={<Clock className="size-4" />} />
+          <CardHeader title="Semaine type" subtitle="Heure du Maroc · clique sur × pour retirer un créneau" icon={<Clock className="size-4" />} />
           <div className="px-5 pb-2">
             <div className="ms-14 flex justify-between text-[10px] font-semibold text-slate-400">
               {[6, 9, 12, 15, 18, 21].map((h) => (

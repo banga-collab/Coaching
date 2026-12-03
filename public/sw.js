@@ -1,12 +1,12 @@
-/* Service worker Moov'Up Coach — minimal : coque statique + page hors ligne. */
-const VERSION = "moovup-v1";
+/* Service worker Gymora Coach — minimal : coque statique + page hors ligne. */
+const VERSION = "gymora-v1";
 const SHELL = ["/logo.png", "/icons/icon-192.png", "/icons/icon-512.png"];
 
-const OFFLINE_HTML = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hors ligne · Moov'Up</title>
-<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#f4f6f8;color:#16212b;font:15px/1.5 system-ui,sans-serif;padding:24px;box-sizing:border-box}
+const OFFLINE_HTML = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hors ligne · Gymora</title>
+<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#f4f6f8;color:#1b1530;font:15px/1.5 system-ui,sans-serif;padding:24px;box-sizing:border-box}
 .c{max-width:360px;text-align:center;background:#fff;border:1px solid #e5e9ee;border-radius:20px;padding:32px 24px}
 img{width:72px;height:72px}h1{font-size:19px;margin:16px 0 6px}p{color:#66727e;margin:0 0 20px}
-button{background:#1a6d8e;color:#fff;border:0;border-radius:12px;height:42px;padding:0 20px;font-weight:600;font-size:14px;cursor:pointer}</style></head>
+button{background:#7048e8;color:#fff;border:0;border-radius:12px;height:42px;padding:0 20px;font-weight:600;font-size:14px;cursor:pointer}</style></head>
 <body><div class="c"><img src="/icons/icon-192.png" alt=""><h1>Vous êtes hors ligne</h1><p>Vérifiez votre connexion Internet puis réessayez. Vos données sont en sécurité.</p><button onclick="location.reload()">Réessayer</button></div></body></html>`;
 
 self.addEventListener("install", (event) => {

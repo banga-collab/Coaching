@@ -70,7 +70,7 @@ export function Section({ id, title, subtitle, icon, children, action }: { id?: 
     <section id={id} className="mt-8 scroll-mt-20">
       <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
         <div className="flex items-center gap-2.5">
-          <span className="grid size-8 place-items-center rounded-lg bg-[#0f3a4b] text-white">{icon}</span>
+          <span className="grid size-8 place-items-center rounded-lg bg-[#3b2386] text-white">{icon}</span>
           <div>
             <h2 className="font-display text-lg font-extrabold tracking-tight text-ink">{title}</h2>
             {subtitle && <p className="text-xs text-muted">{subtitle}</p>}
@@ -198,7 +198,7 @@ export function Heatmap({ heat }: { heat: CeoData["activity"]["heat"] }) {
         </div>
       </div>
       <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted">
-        <span>{fmtInt(heat.total)} séances réalisées ou manquées · heure d&apos;Agadir</span>
+        <span>{fmtInt(heat.total)} séances réalisées ou manquées · heure du Maroc</span>
         <span className="flex items-center gap-1.5">
           Moins
           {[0.14, 0.35, 0.56, 0.78, 1].map((a) => (

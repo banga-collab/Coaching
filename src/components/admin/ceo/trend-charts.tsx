@@ -40,15 +40,15 @@ export function SalesChart({ data }: { data: SalesRow[] }) {
         <AreaChart data={data} margin={{ top: 8, right: 6, left: -6, bottom: 0 }}>
           <defs>
             <linearGradient id="ceoSales" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#e8782a" stopOpacity={0.35} />
-              <stop offset="100%" stopColor="#e8782a" stopOpacity={0.02} />
+              <stop offset="0%" stopColor="#8cc61d" stopOpacity={0.35} />
+              <stop offset="100%" stopColor="#8cc61d" stopOpacity={0.02} />
             </linearGradient>
           </defs>
           <CartesianGrid stroke="var(--color-line)" vertical={false} />
           <XAxis dataKey="label" {...AXIS} dy={6} interval="preserveStartEnd" minTickGap={14} tickFormatter={monthOnly} />
           <YAxis {...AXIS} width={52} tickFormatter={(v: number) => compact(v)} />
           <Tooltip content={<Tip money />} cursor={{ stroke: "var(--color-line)" }} />
-          <Area type="monotone" dataKey="ventes" name="Ventes" stroke="#e8782a" strokeWidth={2.5} fill="url(#ceoSales)" dot={{ r: 3, fill: "#e8782a", strokeWidth: 0 }} activeDot={{ r: 5 }} isAnimationActive={false} />
+          <Area type="monotone" dataKey="ventes" name="Ventes" stroke="#8cc61d" strokeWidth={2.5} fill="url(#ceoSales)" dot={{ r: 3, fill: "#8cc61d", strokeWidth: 0 }} activeDot={{ r: 5 }} isAnimationActive={false} />
         </AreaChart>
       </ResponsiveContainer>
     </div>
@@ -66,8 +66,8 @@ export function ClientsChart({ data }: { data: SalesRow[] }) {
           <YAxis allowDecimals={false} {...AXIS} />
           <Tooltip content={<Tip />} cursor={{ fill: "var(--color-canvas)" }} />
           <Legend iconType="circle" iconSize={8} wrapperStyle={{ fontSize: 12, paddingTop: 10 }} formatter={(v) => <span className="text-muted">{v}</span>} />
-          <Bar dataKey="clients" name="Clients venus" fill="#1a6d8e" radius={[4, 4, 0, 0]} maxBarSize={34} isAnimationActive={false} />
-          <Line type="monotone" dataKey="nouveaux" name="Nouveaux clients" stroke="#e8782a" strokeWidth={2.5} dot={{ r: 3, fill: "#e8782a", strokeWidth: 0 }} isAnimationActive={false} />
+          <Bar dataKey="clients" name="Clients venus" fill="#7048e8" radius={[4, 4, 0, 0]} maxBarSize={34} isAnimationActive={false} />
+          <Line type="monotone" dataKey="nouveaux" name="Nouveaux clients" stroke="#8cc61d" strokeWidth={2.5} dot={{ r: 3, fill: "#8cc61d", strokeWidth: 0 }} isAnimationActive={false} />
         </ComposedChart>
       </ResponsiveContainer>
     </div>
@@ -99,7 +99,7 @@ export function CoachSalesChart({ data }: { data: { name: string; value: number;
               );
             }}
           />
-          <Bar dataKey="value" name="Ventes" fill="#1a6d8e" radius={[0, 6, 6, 0]} maxBarSize={26} isAnimationActive={false} />
+          <Bar dataKey="value" name="Ventes" fill="#7048e8" radius={[0, 6, 6, 0]} maxBarSize={26} isAnimationActive={false} />
         </BarChart>
       </ResponsiveContainer>
     </div>

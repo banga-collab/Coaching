@@ -11,7 +11,7 @@ import { sampleId } from "./ids";
 import type { HealthDetails, HealthMetric, HealthSource } from "./types";
 import { METRIC_META } from "./types";
 
-const g = globalThis as unknown as { __moovupHealthSeeded?: WeakSet<object> };
+const g = globalThis as unknown as { __gymoraHealthSeeded?: WeakSet<object> };
 
 function rng(seed: number) {
   let a = seed;
@@ -30,7 +30,7 @@ const hm = (min: number) => {
 
 export function ensureHealthDemo() {
   const db = demoDb();
-  const seeded = (g.__moovupHealthSeeded ??= new WeakSet());
+  const seeded = (g.__gymoraHealthSeeded ??= new WeakSet());
   if (seeded.has(db)) return;
   seeded.add(db);
   const karim = (db.clients ?? []).find((c) => c.user_id === DEMO_CLIENT_USER);

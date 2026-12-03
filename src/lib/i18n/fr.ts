@@ -106,7 +106,7 @@ export const fr: Dict = {
   "demo.short": "Démo",
 
   /* ---------- Connexion ---------- */
-  "auth.place": "Complexe Moov'Up Sports · Agadir",
+  "auth.place": "Gymora Fitness Club",
   "auth.headline1": "Chaque séance compte.",
   "auth.headline2": "Chaque progrès se voit.",
   "auth.intro": "L'espace des coachs et des adhérents pour suivre les entraînements, la progression et la santé.",
@@ -114,7 +114,7 @@ export const fr: Dict = {
   "auth.f2": "Courbes de progression automatiques",
   "auth.f3": "Bilans de santé et alertes",
   "auth.login.title": "Bon retour 👋",
-  "auth.login.sub": "Connecte-toi à ton espace Moov'Up.",
+  "auth.login.sub": "Connecte-toi à ton espace Gymora.",
   "auth.signup.title": "Créer mon compte",
   "auth.signup.sub": "Utilise l'e-mail que tu as donné à ton coach pour retrouver ton suivi.",
   "auth.fullName": "Nom complet",
@@ -142,7 +142,7 @@ export const fr: Dict = {
   "moi.welcome": "Bienvenue {name} 👋",
   "moi.hi": "Salut {name} 💪",
   "moi.goal": "Objectif : {goal}",
-  "moi.followUp": "Ton suivi Moov'Up",
+  "moi.followUp": "Ton suivi Gymora",
   "moi.notLinked": "Ton dossier n'est pas encore relié",
   "moi.notLinkedText": "Demande à ton coach d'ajouter ton e-mail ({email}) à ta fiche.",
   "moi.tab.progression": "Progression",
@@ -186,7 +186,7 @@ export const fr: Dict = {
   "report.optional": "facultatif",
   "report.submit": "Envoyer le signalement",
   "report.sentTitle": "Merci, c'est transmis !",
-  "report.sentText": "L'équipe Moov'Up a été prévenue et va s'en occuper rapidement.",
+  "report.sentText": "L'équipe Gymora a été prévenue et va s'en occuper rapidement.",
   "report.again": "Signaler autre chose",
 
   /* ---------- Navigation simplifiée, « + », recherche, Ma journée, fiches ---------- */

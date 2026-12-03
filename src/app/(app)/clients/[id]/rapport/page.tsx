@@ -69,7 +69,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
               Édité le {fmtDate(new Date())} par {me.full_name || "le coach"}
             </p>
           </div>
-          <Image src="/logo.png" alt="Complexe Moov'Up Sports" width={473} height={136} className="h-auto w-40 shrink-0" />
+          <Image src="/logo.png" alt="Gymora Fitness Club" width={473} height={136} className="h-auto w-40 shrink-0" />
         </header>
 
         <section className="grid grid-cols-3 gap-3">
@@ -149,7 +149,7 @@ export default async function ReportPage({ params }: { params: Promise<{ id: str
         )}
 
         <footer className="border-t border-line pt-4 text-center text-xs text-muted">
-          Complexe Moov&apos;Up Sports · Agadir — Document de suivi sportif, ne remplace pas un avis médical.
+          Gymora Fitness Club — Document de suivi sportif, ne remplace pas un avis médical.
         </footer>
       </div>
     </div>

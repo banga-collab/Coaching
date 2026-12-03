@@ -13,7 +13,7 @@ export function ServiceWorkerRegister() {
 }
 
 type BeforeInstallPromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: "accepted" | "dismissed" }> };
-const KEY = "moovup-install-dismissed";
+const KEY = "gymora-install-dismissed";
 
 function wasDismissed() {
   try {
@@ -31,7 +31,7 @@ function remember() {
 }
 
 /** Bandeau « Installer l'app » sur mobile (Android : beforeinstallprompt ; iOS : astuce Partager). */
-export function InstallPrompt({ appName = "Moov'Up" }: { appName?: string }) {
+export function InstallPrompt({ appName = "Gymora" }: { appName?: string }) {
   const [evt, setEvt] = useState<BeforeInstallPromptEvent | null>(null);
   const [ios, setIos] = useState(false);
   const [open, setOpen] = useState(false);

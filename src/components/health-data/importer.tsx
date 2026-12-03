@@ -203,7 +203,7 @@ export function ExportHelp() {
       <details className="group rounded-xl border border-line bg-white px-4 py-3">
         <summary className="cursor-pointer font-semibold text-ink">Autres montres Android (Wear OS, Fitbit, Garmin…) : Health Connect</summary>
         <p className="mt-2 text-slate-700">
-          Health Connect n&apos;exporte qu&apos;une base de données illisible ici. Utilisez une application d&apos;export Health Connect vers CSV/JSON, ou un tableur avec une ligne par jour (colonnes <i>date, pas, sommeil, fc_repos, poids</i>). L&apos;application Android Moov&apos;Up synchronisera ensuite automatiquement.
+          Health Connect n&apos;exporte qu&apos;une base de données illisible ici. Utilisez une application d&apos;export Health Connect vers CSV/JSON, ou un tableur avec une ligne par jour (colonnes <i>date, pas, sommeil, fc_repos, poids</i>). L&apos;application Android Gymora synchronisera ensuite automatiquement.
         </p>
       </details>
     </div>

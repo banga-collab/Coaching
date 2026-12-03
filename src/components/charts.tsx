@@ -14,8 +14,8 @@ import {
   Legend,
 } from "recharts";
 
-export const BRAND = "#1a6d8e";
-export const ACCENT = "#e8782a";
+export const BRAND = "#7048e8";
+export const ACCENT = "#8cc61d";
 export const GRAY = "#94a3b8";
 
 export type Series = { key: string; label: string; color: string; unit?: string; right?: boolean; dashed?: boolean };

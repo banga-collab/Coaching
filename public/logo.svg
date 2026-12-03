@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 473 136" width="473" height="136">
+  <g transform="translate(8 12) scale(0.2188)">
+    <rect width="512" height="512" rx="116" fill="#5b34d1"/>
+    <path d="M352 178 A118 118 0 1 0 374 290 H262" fill="none" stroke="#ffffff" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="374" cy="166" r="34" fill="#a8e03b"/>
+  </g>
+  <text x="140" y="92" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="74" letter-spacing="-2" fill="#1b1530">gymora</text>
+</svg>

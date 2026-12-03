@@ -103,7 +103,7 @@ export function Sidebar({
                 )}
               >
                 {on && <span className="absolute -start-3 top-1/2 h-5 w-1 -translate-y-1/2 rounded-e-full bg-accent-500" />}
-                <it.icon className={cn("size-[19px] shrink-0", on ? "text-brand-500" : "text-slate-400 group-hover:text-ink")} strokeWidth={on ? 2.2 : 1.9} />
+                <it.icon className={cn("nav-ico size-[19px] shrink-0", on ? "nav-ico-on text-brand-500" : "text-slate-400 group-hover:text-ink")} strokeWidth={on ? 2.2 : 1.9} />
                 <span className="flex-1 truncate">{navLabel(t, it)}</span>
                 <Pending />
                 {dot && <span className="size-2 rounded-full bg-accent-500" aria-hidden />}
@@ -162,7 +162,7 @@ export function Sidebar({
               aria-current={navMatch(it.href, path) ? "page" : undefined}
               className={cn("relative flex min-w-14 flex-col items-center gap-0.5 rounded-xl px-2 py-1.5 text-[10.5px] font-semibold", active(it.href) ? "text-brand-500" : "text-slate-400")}
             >
-              <it.icon className="size-5" />
+              <it.icon className={cn("tab-ico size-5", active(it.href) && "tab-ico-on")} />
               {navShort(t, it)}
               {dot && <span className="absolute end-2 top-0.5 size-2 rounded-full bg-accent-500" />}
             </Link>

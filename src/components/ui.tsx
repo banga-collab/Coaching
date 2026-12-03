@@ -13,7 +13,7 @@ const variants: Record<Variant, string> = {
   danger: "bg-white text-red-600 border border-red-200 hover:bg-red-50",
 };
 const btnBase =
-  "inline-flex items-center justify-center gap-2 rounded-xl px-4 h-10 text-sm font-semibold transition-all duration-150 active:scale-[.98] disabled:opacity-60 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-100 whitespace-nowrap";
+  "btn-anim inline-flex items-center justify-center gap-2 rounded-xl px-4 h-10 text-sm font-semibold transition-all duration-150 active:scale-[.98] disabled:opacity-60 disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-100 whitespace-nowrap";
 
 export function buttonClass(variant: Variant = "primary", className?: string) {
   return cn(btnBase, variants[variant], className);
@@ -99,11 +99,11 @@ export function Avatar({ name, size = 40, className }: { name: string; size?: nu
 /* ---------- KPI ---------- */
 export function Kpi({ label, value, delta, tone = "brand", icon, positive }: { label: string; value: ReactNode; delta?: ReactNode; tone?: "brand" | "accent"; icon?: ReactNode; positive?: boolean }) {
   return (
-    <Card className="relative overflow-hidden p-5">
+    <Card className="kpi-card relative overflow-hidden p-5">
       <div className={cn("absolute inset-x-0 top-0 h-1", tone === "brand" ? "bg-brand-500" : "bg-accent-500")} />
       <div className="flex items-start justify-between">
         <p className="text-[13px] font-medium text-muted">{label}</p>
-        {icon && <span className={cn("grid size-9 place-items-center rounded-xl", tone === "brand" ? "bg-brand-50 text-brand-500" : "bg-accent-50 text-accent-500")}>{icon}</span>}
+        {icon && <span className={cn("kpi-ico grid size-9 place-items-center rounded-xl", tone === "brand" ? "bg-brand-50 text-brand-500" : "bg-accent-50 text-accent-500")}>{icon}</span>}
       </div>
       <p className={cn("mt-1 font-display text-[28px] font-extrabold tracking-tight", tone === "brand" ? "text-brand-500" : "text-accent-500")}>{value}</p>
       {delta !== undefined && (

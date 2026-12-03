@@ -1,5 +1,5 @@
 -- =============================================================
--- Moov'Up Coach — V5 : rôles (head coach), fiche coach, espace admin
+-- Gymora Coach — V5 : rôles (head coach), fiche coach, espace admin
 --
 -- ORDRE D'EXÉCUTION :
 --   schema.sql → v5-roles.sql (CE FICHIER) → v5-planning.sql → v5-planning-2.sql → v5-bilan.sql

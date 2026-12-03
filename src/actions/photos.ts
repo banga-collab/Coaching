@@ -53,7 +53,7 @@ export async function uploadPhotoAction(_: FormState, fd: FormData): Promise<For
   let url: string | null = null;
   if (DEMO) {
     // Mode démo : aucun fichier n'est stocké, on enregistre une image d'illustration
-    url = `https://picsum.photos/seed/moovup-${crypto.randomUUID().slice(0, 8)}/600/800?grayscale`;
+    url = `https://picsum.photos/seed/gymora-${crypto.randomUUID().slice(0, 8)}/600/800?grayscale`;
   } else if (hasFile) {
     const fromName = file.name.includes(".") ? file.name.split(".").pop()!.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 5) : "";
     const ext = EXT[file.type] ?? (fromName || "jpg");

@@ -1,58 +1,58 @@
-# Moov'Up Coach sur Android (Google Play)
+# Gymora Coach sur Android (Google Play)
 
-L'application web Moov'Up Coach est déjà **installable** (PWA). Pour la mettre sur le **Google Play Store**, on l'emballe dans une petite application Android appelée **TWA** (*Trusted Web Activity*) : c'est Chrome qui affiche le site en plein écran, sans barre d'adresse. Avantages : gratuit, aucune deuxième application à maintenir, chaque mise à jour du site est immédiatement dans l'application.
+L'application web Gymora Coach est déjà **installable** (PWA). Pour la mettre sur le **Google Play Store**, on l'emballe dans une petite application Android appelée **TWA** (*Trusted Web Activity*) : c'est Chrome qui affiche le site en plein écran, sans barre d'adresse. Avantages : gratuit, aucune deuxième application à maintenir, chaque mise à jour du site est immédiatement dans l'application.
 
 Ce qui est déjà prêt dans le projet :
 
 | Élément | Fichier | État |
 |---|---|---|
-| Manifeste (nom, couleurs Moov'Up, icônes 192/512 normales et « maskable », raccourcis, catégories) | `src/app/manifest.ts` | prêt |
+| Manifeste (nom, couleurs Gymora, icônes 192/512 normales et « maskable », raccourcis, catégories) | `src/app/manifest.ts` | prêt |
 | Captures d'écran pour le Play Store | `public/screenshots/` | à ajouter (voir étape 6) |
 | Fichier de liaison site ↔ application | `public/.well-known/assetlinks.json` | modèle : empreinte à remplir (étape 5) |
 | API pour que l'application envoie les données des montres | `POST /api/health/sync` | prête (voir dernière partie) |
 
-Nom de paquet proposé : **`ma.moovup.coach`** (identifiant unique sur Google Play, définitif après la 1re publication).
+Nom de paquet proposé : **`app.gymora.coach`** (identifiant unique sur Google Play, définitif après la 1re publication).
 
 ---
 
 ## 1. Avant de commencer
 
-1. Le site doit être **en ligne en HTTPS** sur son domaine définitif (ex. `https://coach.moovup.ma`).
-2. Ouvrir `https://coach.moovup.ma/manifest.webmanifest` : le texte du manifeste doit s'afficher.
-3. Ouvrir `https://coach.moovup.ma/.well-known/assetlinks.json` **dans une fenêtre de navigation privée** (sans être connecté) : le fichier doit s'afficher, et **pas** la page de connexion. Si la page de connexion apparaît, il faut ajouter `/.well-known` à la liste des chemins publics de `src/lib/supabase/middleware.ts` (et `/api/health/sync` pour l'application mobile).
+1. Le site doit être **en ligne en HTTPS** sur son domaine définitif (ex. `https://coach.gymora.app`).
+2. Ouvrir `https://coach.gymora.app/manifest.webmanifest` : le texte du manifeste doit s'afficher.
+3. Ouvrir `https://coach.gymora.app/.well-known/assetlinks.json` **dans une fenêtre de navigation privée** (sans être connecté) : le fichier doit s'afficher, et **pas** la page de connexion. Si la page de connexion apparaît, il faut ajouter `/.well-known` à la liste des chemins publics de `src/lib/supabase/middleware.ts` (et `/api/health/sync` pour l'application mobile).
 
 ## 2. Générer l'application gratuitement avec PWABuilder (le plus simple)
 
 1. Aller sur **https://www.pwabuilder.com** (gratuit, aucun compte nécessaire).
-2. Coller l'adresse du site (`https://coach.moovup.ma`) et cliquer sur **Start**.
+2. Coller l'adresse du site (`https://coach.gymora.app`) et cliquer sur **Start**.
 3. PWABuilder affiche une note du manifeste : les éléments en rouge sont à corriger, les avertissements jaunes sont facultatifs.
 4. Cliquer sur **Package for stores** → **Android** → **Generate Package**.
 5. Dans les options :
-   - **Package ID** : `ma.moovup.coach`
-   - **App name** : `Moov'Up Coach` — **Short name** : `Moov'Up Coach`
+   - **Package ID** : `app.gymora.coach`
+   - **App name** : `Gymora Coach` — **Short name** : `Gymora Coach`
    - **Version** : `1.0.0` et **Version code** : `1` (à augmenter de 1 à chaque nouvelle publication)
-   - **Signing key** : laisser **« Create new »** et remplir nom, organisation (Moov'Up), pays (MA).
+   - **Signing key** : laisser **« Create new »** et remplir nom, organisation (Gymora), pays (MA).
 6. Télécharger le fichier ZIP. Il contient :
    - `*.aab` : le fichier à envoyer sur Google Play ;
    - `*.apk` : le fichier à installer directement sur un téléphone pour tester ;
    - `signing.keystore` + `signing-key-info.txt` : **la clé de signature et son mot de passe. À conserver précieusement (2 copies : clé USB + coffre-fort de mots de passe). Sans elle, impossible de publier une mise à jour.**
    - `assetlinks.json` : contient l'empreinte de cette clé.
 
-> Alternative en ligne de commande : **Bubblewrap** (`npm i -g @bubblewrap/cli`, puis `bubblewrap init --manifest https://coach.moovup.ma/manifest.webmanifest` et `bubblewrap build`). Même résultat, demande Java et le SDK Android (installés automatiquement par l'outil).
+> Alternative en ligne de commande : **Bubblewrap** (`npm i -g @bubblewrap/cli`, puis `bubblewrap init --manifest https://coach.gymora.app/manifest.webmanifest` et `bubblewrap build`). Même résultat, demande Java et le SDK Android (installés automatiquement par l'outil).
 
 ## 3. Tester l'APK sur un téléphone Android
 
 1. Envoyer le fichier `.apk` sur le téléphone (câble USB, Google Drive ou WhatsApp vers soi-même).
 2. L'ouvrir sur le téléphone ; Android demande d'**autoriser l'installation d'applications inconnues** pour l'app utilisée (Fichiers, Drive…) : accepter pour ce test.
-3. Ouvrir **Moov'Up Coach** depuis l'écran d'accueil.
+3. Ouvrir **Gymora Coach** depuis l'écran d'accueil.
    - Si une **barre d'adresse** apparaît en haut : la liaison site ↔ application n'est pas encore validée (étape 5). L'application fonctionne quand même.
    - Vérifier : connexion, menu, prise de photo, scan QR, rotation, bouton retour.
 4. Chrome doit être installé et à jour sur le téléphone (c'est le cas sur presque tous les Android).
 
 ## 4. Publier sur Google Play
 
-1. **Créer le compte développeur** (à faire par le propriétaire, au nom de Moov'Up) : https://play.google.com/console → frais uniques de **25 $**, pièce d'identité, et pour un compte « Organisation » le numéro D-U-N-S de l'entreprise (gratuit, à demander à l'avance car cela prend quelques jours).
-2. **Créer une application** : nom « Moov'Up Coach », langue par défaut Français, type *Application*, *Gratuite*.
+1. **Créer le compte développeur** (à faire par le propriétaire, au nom de Gymora) : https://play.google.com/console → frais uniques de **25 $**, pièce d'identité, et pour un compte « Organisation » le numéro D-U-N-S de l'entreprise (gratuit, à demander à l'avance car cela prend quelques jours).
+2. **Créer une application** : nom « Gymora Coach », langue par défaut Français, type *Application*, *Gratuite*.
 3. Remplir la **fiche du Play Store** : description courte (80 caractères) et longue, icône 512×512 (`public/icons/icon-512.png`), image de présentation 1024×500, au moins **2 captures d'écran** de téléphone.
 4. Remplir les questionnaires obligatoires : classification du contenu, public cible (adultes), **sécurité des données** (données collectées : nom, e-mail, téléphone, **données de santé et de forme** si la santé connectée est utilisée ; chiffrées en transit ; l'utilisateur peut demander leur suppression), et l'adresse de la **politique de confidentialité** (page à publier sur le site).
 5. **Production → Créer une version** → envoyer le fichier `.aab`. Accepter « Signature d'application par Google Play » (recommandé).
@@ -66,7 +66,7 @@ Google Play **re-signe** l'application avec sa propre clé : il faut donc mettre
 1. Play Console → l'application → **Tester et publier → Configuration → Intégrité de l'application → Signature d'application**.
 2. Copier l'**empreinte du certificat SHA-256** de la « clé de signature d'application » (format `AB:12:CD:…`).
 3. Dans `public/.well-known/assetlinks.json`, remplacer la première ligne `A_REMPLACER…` par cette empreinte. Remplacer la seconde par l'empreinte de `signing-key-info.txt` de PWABuilder (pour que l'APK de test fonctionne aussi), ou supprimer cette seconde ligne.
-4. Mettre le site en ligne, puis vérifier avec l'outil de Google : https://developers.google.com/digital-asset-links/tools/generator (domaine + `ma.moovup.coach` + empreinte → « Test statement »).
+4. Mettre le site en ligne, puis vérifier avec l'outil de Google : https://developers.google.com/digital-asset-links/tools/generator (domaine + `app.gymora.coach` + empreinte → « Test statement »).
 5. Désinstaller / réinstaller l'application : la barre d'adresse disparaît.
 
 ## 6. Captures d'écran et mises à jour
@@ -86,7 +86,7 @@ Un site web ne peut pas lire les montres. Aujourd'hui, l'adhérent importe le fi
 3. Une fois par jour (WorkManager), l'application lit les 7 derniers jours, calcule **une valeur par jour** et l'envoie à l'API :
 
 ```
-POST https://coach.moovup.ma/api/health/sync
+POST https://coach.gymora.app/api/health/sync
 Authorization: Bearer mvh_xxxxxxxx   ← code créé par l'adhérent dans /moi/sante › Application mobile
 Content-Type: application/json
 

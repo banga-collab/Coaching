@@ -1,4 +1,4 @@
-/** CSV « ; » avec BOM (ouvre correctement les accents dans Excel), précédé de l'en-tête Moov'Up. */
+/** CSV « ; » avec BOM (ouvre correctement les accents dans Excel), précédé de l'en-tête Gymora. */
 import { byLine, titleLine, type Cell, type ExportMeta } from "./common";
 
 const nf = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2, useGrouping: false });

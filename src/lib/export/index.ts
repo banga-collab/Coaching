@@ -1,5 +1,5 @@
 /**
- * Module d'export commun : Excel (.xlsx), PDF (page imprimable) et CSV, avec l'en-tête Moov'Up
+ * Module d'export commun : Excel (.xlsx), PDF (page imprimable) et CSV, avec l'en-tête Gymora
  * (titre, qui a exporté, date à Agadir, filtres actifs).
  *
  *   return exportResponse({ format, title: "Clients", kind: "clients", user, filters, header, rows });

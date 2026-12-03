@@ -1,6 +1,6 @@
-# Moov'Up Coach
+# Gymora Coach
 
-CRM de coaching du Complexe Moov'Up Sports (Agadir) : clients, séances, progression, bilans de santé, programmes, facturation, messagerie, espace adhérent, réservation en ligne et assistant IA.
+CRM de coaching du Gymora Coach, CRM de coaching pour salles de sport : clients, séances, progression, bilans de santé, programmes, facturation, messagerie, espace adhérent, réservation en ligne et assistant IA.
 
 ## Modules
 
@@ -17,7 +17,7 @@ CRM de coaching du Complexe Moov'Up Sports (Agadir) : clients, séances, progres
 npm run dev:demo
 ```
 
-Ouvre http://localhost:3000 : des clients, séances, factures, messages… fictifs sont chargés. Connecte-toi avec un compte de démonstration (affichés sur la page de connexion) : admin@moovup.ma / moovup2026, sara@moovup.ma / coach2026 ou karim@example.com / adherent2026. Les modifications ne sont pas sauvegardées.
+Ouvre http://localhost:3000 : des clients, séances, factures, messages… fictifs sont chargés. Connecte-toi avec un compte de démonstration (affichés sur la page de connexion) : admin@gymora.app / gymora2026, sara@gymora.app / coach2026 ou karim@example.com / adherent2026. Les modifications ne sont pas sauvegardées.
 
 ## Mise en route (une seule fois)
 

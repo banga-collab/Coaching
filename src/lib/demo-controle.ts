@@ -1,4 +1,4 @@
-/** Démo : Moov'Up Lady (Sara + Houda), pointages à la borne et avis des clientes */
+/** Démo : Gymora Lady (Sara + Houda), pointages à la borne et avis des clientes */
 type Row = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
 type DB = Record<string, Row[]>;
 import { dayKey } from "./utils";
@@ -10,7 +10,7 @@ export const DEMO_LADY_CLIENT = "00000000-0000-4000-8000-000000000007";
 export function seedControle(db: DB, uid: () => string): DB {
   const profiles: Row[] = (db.profiles ?? []).map((p) => ({ ...p, espace: p.id === SARA ? "lady" : (p.espace ?? "mixte") }));
   profiles.push(
-    { id: DEMO_HOUDA, full_name: "Houda Benali", email: "houda@moovup.ma", role: "coach", created_at: new Date(Date.now() - 80 * 86400000).toISOString(), phone: "06 61 00 00 06", active: true, coach_pct: 0, sales_pct: 0, specialties: ["Pilates", "Cardio"], espace: "lady" },
+    { id: DEMO_HOUDA, full_name: "Houda Benali", email: "houda@gymora.app", role: "coach", created_at: new Date(Date.now() - 80 * 86400000).toISOString(), phone: "06 61 00 00 06", active: true, coach_pct: 0, sales_pct: 0, specialties: ["Pilates", "Cardio"], espace: "lady" },
     { id: DEMO_LADY_CLIENT, full_name: "Imane Chraibi", email: "imane@example.com", role: "client", created_at: new Date(Date.now() - 100 * 86400000).toISOString() },
   );
   const clients = (db.clients ?? []).map((c) => ({ ...c }));

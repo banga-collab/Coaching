@@ -99,7 +99,7 @@ export const en: Dict = {
   "demo.badge": "Demo mode · sample data",
   "demo.short": "Demo",
 
-  "auth.place": "Moov'Up Sports Complex · Agadir",
+  "auth.place": "Gymora Fitness Club",
   "auth.headline1": "Every session counts.",
   "auth.headline2": "Every bit of progress shows.",
   "auth.intro": "The space for coaches and members to track workouts, progress and health.",
@@ -107,7 +107,7 @@ export const en: Dict = {
   "auth.f2": "Automatic progress charts",
   "auth.f3": "Health checks and alerts",
   "auth.login.title": "Welcome back 👋",
-  "auth.login.sub": "Sign in to your Moov'Up space.",
+  "auth.login.sub": "Sign in to your Gymora space.",
   "auth.signup.title": "Create my account",
   "auth.signup.sub": "Use the e-mail you gave your coach to find your follow-up.",
   "auth.fullName": "Full name",
@@ -134,7 +134,7 @@ export const en: Dict = {
   "moi.welcome": "Welcome {name} 👋",
   "moi.hi": "Hi {name} 💪",
   "moi.goal": "Goal: {goal}",
-  "moi.followUp": "Your Moov'Up follow-up",
+  "moi.followUp": "Your Gymora follow-up",
   "moi.notLinked": "Your file is not linked yet",
   "moi.notLinkedText": "Ask your coach to add your e-mail ({email}) to your file.",
   "moi.tab.progression": "Progress",
@@ -177,7 +177,7 @@ export const en: Dict = {
   "report.optional": "optional",
   "report.submit": "Send the report",
   "report.sentTitle": "Thank you, it has been sent!",
-  "report.sentText": "The Moov'Up team has been notified and will take care of it quickly.",
+  "report.sentText": "The Gymora team has been notified and will take care of it quickly.",
   "report.again": "Report something else",
 
   /* ---------- Navigation simplifiée, « + », recherche, Ma journée, fiches ---------- */

@@ -99,7 +99,7 @@ export const ar: Dict = {
   "demo.badge": "وضع تجريبي · بيانات وهمية",
   "demo.short": "تجريبي",
 
-  "auth.place": "مركب موف أب الرياضي · أكادير",
+  "auth.place": "مركب جيمورا الرياضي · أكادير",
   "auth.headline1": "كل حصة مهمة.",
   "auth.headline2": "وكل تقدّم يظهر.",
   "auth.intro": "فضاء المدربين والمنخرطين لتتبع التمارين والتقدم والصحة.",
@@ -107,7 +107,7 @@ export const ar: Dict = {
   "auth.f2": "منحنيات تقدم تلقائية",
   "auth.f3": "فحوصات صحية وتنبيهات",
   "auth.login.title": "مرحبًا بعودتك 👋",
-  "auth.login.sub": "سجّل الدخول إلى فضائك في موف أب.",
+  "auth.login.sub": "سجّل الدخول إلى فضائك في جيمورا.",
   "auth.signup.title": "إنشاء حسابي",
   "auth.signup.sub": "استعمل البريد الإلكتروني الذي أعطيته لمدربك لاسترجاع متابعتك.",
   "auth.fullName": "الاسم الكامل",
@@ -134,7 +134,7 @@ export const ar: Dict = {
   "moi.welcome": "مرحبًا {name} 👋",
   "moi.hi": "أهلًا {name} 💪",
   "moi.goal": "الهدف: {goal}",
-  "moi.followUp": "متابعتك في موف أب",
+  "moi.followUp": "متابعتك في جيمورا",
   "moi.notLinked": "ملفك غير مربوط بعد",
   "moi.notLinkedText": "اطلب من مدربك إضافة بريدك ({email}) إلى ملفك.",
   "moi.tab.progression": "التقدم",
@@ -177,7 +177,7 @@ export const ar: Dict = {
   "report.optional": "اختياري",
   "report.submit": "إرسال البلاغ",
   "report.sentTitle": "شكرًا، تم الإرسال!",
-  "report.sentText": "تم إشعار فريق موف أب وسيتكفل بالأمر بسرعة.",
+  "report.sentText": "تم إشعار فريق جيمورا وسيتكفل بالأمر بسرعة.",
   "report.again": "الإبلاغ عن شيء آخر",
 
   /* ---------- Navigation simplifiée, « + », recherche, Ma journée, fiches ---------- */

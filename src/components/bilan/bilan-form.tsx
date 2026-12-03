@@ -426,7 +426,7 @@ export function BilanForm({
           <input type="checkbox" name="consent" defaultChecked={!!bilanId} required className="mt-0.5 size-4 accent-brand-500" />
           <span>
             <ShieldCheck className="mr-1 inline size-4 -translate-y-px" />
-            {tu("Le client accepte", "J'accepte")} que ces données de santé soient conservées par le Complexe Moov&apos;Up Sports, uniquement pour le suivi sportif (loi 09-08). Elles ne remplacent pas un avis médical.
+            {tu("Le client accepte", "J'accepte")} que ces données de santé soient conservées par le Gymora Fitness Club, uniquement pour le suivi sportif (loi 09-08). Elles ne remplacent pas un avis médical.
           </span>
         </label>
         {!coach && (

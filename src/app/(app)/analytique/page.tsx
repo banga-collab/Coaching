@@ -253,7 +253,7 @@ export default async function AnalyticsPage({ searchParams }: { searchParams: Pr
       <Card className="mt-5">
         <CardHeader
           title="Fréquentation par jour et créneau"
-          subtitle="Séances réalisées ou manquées, heure d'Agadir"
+          subtitle="Séances réalisées ou manquées, heure du Maroc"
           icon={<Clock className="size-4" />}
           action={peak.v ? <Badge tone="accent">Pic : {WEEKDAY_FR[peak.wd]} {SLOTS[peak.slot]}h–{SLOTS[peak.slot]! + 2}h</Badge> : undefined}
         />

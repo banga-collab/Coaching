@@ -67,7 +67,7 @@ export function FoodForm({ food }: { food?: Food | null }) {
         </p>
       )}
       <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-line px-3.5 py-2.5 text-sm transition hover:bg-canvas">
-        <input type="checkbox" name="moroccan" defaultChecked={food?.moroccan ?? true} className="size-4 accent-[#e8782a]" />
+        <input type="checkbox" name="moroccan" defaultChecked={food?.moroccan ?? true} className="size-4 accent-[#8cc61d]" />
         <span>
           <span className="font-semibold text-ink">Plat / produit marocain</span>
           <span className="block text-xs text-muted">Affiche le badge « Plats marocains » dans la recherche</span>

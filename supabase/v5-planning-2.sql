@@ -1,5 +1,5 @@
 -- =====================================================================
--- Moov'Up Coach — V5 planning (2) : prix INDICATIF des séances, index du planning
+-- Gymora Coach — V5 planning (2) : prix INDICATIF des séances, index du planning
 -- Idempotent. Ordre d'exécution :
 --   schema → v5-roles → v5-planning → v5-planning-2 → v5-bilan → health-data → reclamations → v5-securite
 -- Ce fichier ne crée AUCUNE politique RLS et ne redéfinit aucune fonction d'aide

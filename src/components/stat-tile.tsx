@@ -6,8 +6,8 @@ import { cn } from "@/lib/utils";
 type Tone = "brand" | "accent" | "green" | "violet";
 
 const TONES: Record<Tone, { icon: string; line: string; fill: string; glow: string }> = {
-  brand: { icon: "bg-brand-500 text-white shadow-brand-500/30", line: "#1a6d8e", fill: "#1a6d8e", glow: "from-brand-50" },
-  accent: { icon: "bg-accent-500 text-white shadow-accent-500/30", line: "#e8782a", fill: "#e8782a", glow: "from-accent-50" },
+  brand: { icon: "bg-brand-500 text-white shadow-brand-500/30", line: "#7048e8", fill: "#7048e8", glow: "from-brand-50" },
+  accent: { icon: "bg-accent-500 text-white shadow-accent-500/30", line: "#8cc61d", fill: "#8cc61d", glow: "from-accent-50" },
   green: { icon: "bg-emerald-500 text-white shadow-emerald-500/30", line: "#10b981", fill: "#10b981", glow: "from-emerald-50" },
   violet: { icon: "bg-violet-500 text-white shadow-violet-500/30", line: "#8b5cf6", fill: "#8b5cf6", glow: "from-violet-50" },
 };

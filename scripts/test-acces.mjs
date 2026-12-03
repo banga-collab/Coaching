@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Test automatique des accès Moov'Up (Node 18+, aucune dépendance).
+ * Test automatique des accès Gymora (Node 18+, aucune dépendance).
  *
  *   1. Lancer le serveur en mode démo : NEXT_PUBLIC_DEMO=1 (ex. npx next dev -p 3100)
  *   2. node scripts/test-acces.mjs [baseUrl]          (défaut : http://localhost:3100)
@@ -97,7 +97,7 @@ const color = (ok, s) => (process.stdout.isTTY ? `\x1b[${ok ? 32 : 31}m${s}\x1b[
 const LABEL = { ok: "200", redirect: "30x", notfound: "404", error: "ERR" };
 
 async function main() {
-  console.log(`\nTest des accès Moov'Up — ${base}\n`);
+  console.log(`\nTest des accès Gymora — ${base}\n`);
   // Préchauffage (compilation à la demande en dev) + vérification que le serveur répond
   try {
     await fetch(base + "/login", { redirect: "manual", signal: AbortSignal.timeout(TIMEOUT) });

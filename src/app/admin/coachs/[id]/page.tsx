@@ -67,7 +67,7 @@ export default async function AdminCoachPage({ params }: { params: Promise<{ id:
               <p className="text-xs text-muted">clients suivis</p>
             </div>
             <div className="p-5">
-              <CalendarCheck2 className="size-4 text-[#e8782a]" />
+              <CalendarCheck2 className="size-4 text-[#8cc61d]" />
               <p className="mt-2 font-display text-2xl font-extrabold">{done ?? 0}</p>
               <p className="text-xs text-muted">séances réalisées ({month.label})</p>
             </div>
@@ -94,7 +94,7 @@ export default async function AdminCoachPage({ params }: { params: Promise<{ id:
                 <ul className="mt-3 space-y-1 text-sm">
                   {handover.sessions.map((s) => (
                     <li key={s.id} className="flex items-center gap-2">
-                      <CalendarClock className="size-3.5 shrink-0 text-[#e8782a]" />
+                      <CalendarClock className="size-3.5 shrink-0 text-[#8cc61d]" />
                       <Link href={`/seances/${s.id}`} className="truncate hover:text-brand-500">
                         {fmtDate(s.starts_at, { weekday: "short", day: "numeric", month: "short" })} {fmtTime(s.starts_at)} · {handover.clientNames.get(s.client_id) ?? "Client"}
                       </Link>

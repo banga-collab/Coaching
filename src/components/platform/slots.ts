@@ -14,7 +14,7 @@ function tzOffset(at: Date) {
   return Math.round((local - Math.floor(at.getTime() / 60000) * 60000) / 60000);
 }
 
-/** "2026-11-20" + "18:00" (heure d'Agadir) → ISO UTC */
+/** "2026-11-20" + "18:00" (heure du Maroc) → ISO UTC */
 export function zonedIso(dateKey: string, hhmm: string) {
   const [y, m, d] = dateKey.split("-").map(Number);
   const [h, mi] = hhmm.split(":").map(Number);

@@ -67,7 +67,7 @@ export default async function ControlePage({ searchParams }: { searchParams: Pro
 
       {!d.coaches.length ? (
         <Card className="p-8 text-center text-sm text-muted">
-          Aucune coach dans cet espace. Indiquez l&apos;espace « Moov&apos;Up Lady » sur la fiche des coachs (Admin → Coachs → Modifier).
+          Aucune coach dans cet espace. Indiquez l&apos;espace « Gymora Lady » sur la fiche des coachs (Admin → Coachs → Modifier).
         </Card>
       ) : (
         <>

@@ -1,5 +1,5 @@
 /**
- * Contrôle à distance des coachs (pensé pour Moov'Up Lady, où la direction n'entre pas).
+ * Contrôle à distance des coachs (pensé pour Gymora Lady, où la direction n'entre pas).
  * Croise trois sources que la coach ne contrôle pas seule :
  *   - le pointage à la borne de l'accueil (code qui change toutes les 30 s) ;
  *   - la confirmation de chaque séance réalisée par la cliente ;

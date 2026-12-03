@@ -113,7 +113,7 @@ export function seedV3(db: DB, uid: () => string): DB {
       (["face", "profil"] as const).forEach((pose) => {
         progress_photos.push({
           id: uid(), client_id: C(ci).id, taken_on: day(back), pose, storage_path: null,
-          url: PHOTO(`moovup-${ci}-${k}-${pose}`), weight_kg: +(w0 - (ci === 1 ? 0.8 : 2.2) * k * 1.5).toFixed(1),
+          url: PHOTO(`gymora-${ci}-${k}-${pose}`), weight_kg: +(w0 - (ci === 1 ? 0.8 : 2.2) * k * 1.5).toFixed(1),
           notes: k === 0 ? "Photo de départ" : null, shared_publicly: ci === 0, created_by: ADMIN, created_at: day(back),
         });
       });
@@ -153,8 +153,8 @@ export function seedV3(db: DB, uid: () => string): DB {
 
   /* ---------- WhatsApp ---------- */
   const whatsapp_messages = [
-    [0, "session_reminder", "Bonjour Karim 👋 Petit rappel : ta séance est prévue demain à 07:00. À demain au Complexe Moov'Up !", -1, "simule"],
-    [3, "checkin_missing", "Salut Nadia ! N'oublie pas ton check-in de la semaine sur l'app Moov'Up 💪", -2, "simule"],
+    [0, "session_reminder", "Bonjour Karim 👋 Petit rappel : ta séance est prévue demain à 07:00. À demain au Gymora Fitness Club !", -1, "simule"],
+    [3, "checkin_missing", "Salut Nadia ! N'oublie pas ton check-in de la semaine sur l'app Gymora 💪", -2, "simule"],
   ].map(([ci, template, body, d, status]) => ({
     id: uid(), client_id: C(ci as number).id, to_phone: C(ci as number).phone, template, body, status, error: null, provider_id: null, created_at: at(d as number, 18), sent_at: at(d as number, 18),
   }));
@@ -163,7 +163,7 @@ export function seedV3(db: DB, uid: () => string): DB {
   const monthStart = day(-new Date().getDate() + 1);
   const monthEnd = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth() + 1, 0).toISOString().slice(0, 10); })();
   const ch1 = { id: uid(), title: "Défi 12 présences", description: "Viens 12 fois à la salle ce mois-ci.", metric: "presences", unit: "passages", goal_value: 12, start_date: monthStart, end_date: monthEnd, reward: "1 séance de coaching offerte", cover: "🔥", created_by: ADMIN, created_at: monthStart };
-  const ch2 = { id: uid(), title: "Roi du squat", description: "Meilleur squat (1RM) validé par un coach.", metric: "squat_kg", unit: "kg", goal_value: null, start_date: day(-20), end_date: day(10), reward: "T-shirt Moov'Up", cover: "🏋️", created_by: ADMIN, created_at: day(-20) };
+  const ch2 = { id: uid(), title: "Roi du squat", description: "Meilleur squat (1RM) validé par un coach.", metric: "squat_kg", unit: "kg", goal_value: null, start_date: day(-20), end_date: day(10), reward: "T-shirt Gymora", cover: "🏋️", created_by: ADMIN, created_at: day(-20) };
   const ch3 = { id: uid(), title: "100 000 pas", description: "Cumule 100 000 pas sur 2 semaines.", metric: "pas", unit: "pas", goal_value: 100000, start_date: day(-6), end_date: day(8), reward: "Shaker + 1 mois de whey", cover: "👟", created_by: COACH, created_at: day(-6) };
   const challenges = [ch1, ch2, ch3];
   const challenge_entries: Row[] = [];

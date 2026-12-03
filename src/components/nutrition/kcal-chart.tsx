@@ -35,10 +35,10 @@ export function KcalChart({ data, target, height = 220 }: { data: { label: strin
             );
           }}
         />
-        {target > 0 && <ReferenceLine y={target} stroke="#e8782a" strokeDasharray="5 4" strokeWidth={1.5} label={{ value: `Objectif ${nf.format(target)}`, position: "insideTopRight", fontSize: 11, fill: "#c2611b" }} />}
+        {target > 0 && <ReferenceLine y={target} stroke="#8cc61d" strokeDasharray="5 4" strokeWidth={1.5} label={{ value: `Objectif ${nf.format(target)}`, position: "insideTopRight", fontSize: 11, fill: "#c2611b" }} />}
         <Bar dataKey="kcal" radius={[8, 8, 0, 0]} maxBarSize={40} animationDuration={700}>
           {data.map((d, i) => (
-            <Cell key={i} fill={!d.kcal ? "#e2e8f0" : target && d.kcal > target * 1.1 ? "#dc2626" : target && d.kcal < target * 0.8 ? "#94a3b8" : "#1a6d8e"} />
+            <Cell key={i} fill={!d.kcal ? "#e2e8f0" : target && d.kcal > target * 1.1 ? "#dc2626" : target && d.kcal < target * 0.8 ? "#94a3b8" : "#7048e8"} />
           ))}
         </Bar>
       </BarChart>

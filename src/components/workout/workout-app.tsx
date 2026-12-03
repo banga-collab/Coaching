@@ -133,7 +133,7 @@ export function WorkoutApp({
   children?: ReactNode;
 }) {
   const router = useRouter();
-  const storeKey = `moovup:seance:${clientId}`;
+  const storeKey = `gymora:seance:${clientId}`;
   const [phase, setPhase] = useState<Phase>("loading");
   const [live, setLive] = useState<LiveState | null>(null);
   const [now, setNow] = useState(0);
@@ -943,7 +943,7 @@ function AddExerciseSheet({ library, existing, onPick, onClose }: { library: Exe
   );
 }
 
-const CONFETTI_COLORS = ["#e8782a", "#1a6d8e", "#f6b26b", "#34d399", "#60a5fa", "#f472b6"];
+const CONFETTI_COLORS = ["#8cc61d", "#7048e8", "#f6b26b", "#34d399", "#60a5fa", "#f472b6"];
 
 function SummaryScreen({ summary, onBack }: { summary: Summary; onBack: () => void }) {
   const hasPr = summary.prs.length > 0;

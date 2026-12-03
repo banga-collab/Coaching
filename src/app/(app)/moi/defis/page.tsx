@@ -112,7 +112,7 @@ export default async function MyChallengesPage() {
 
                 <div className="p-5">
                   <div className="flex items-center gap-5">
-                    <ProgressRing pct={pct} color={done ? "#10b981" : "#e8782a"}>
+                    <ProgressRing pct={pct} color={done ? "#10b981" : "#8cc61d"}>
                       <div>
                         <p className="font-display text-2xl font-extrabold leading-none text-ink">{mine ? `#${mine.rank}` : "–"}</p>
                         <p className="mt-0.5 text-[11px] font-semibold text-muted">sur {Math.max(rows.length, 1)}</p>

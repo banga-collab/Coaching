@@ -233,14 +233,14 @@ export function reportMeta(data: ReportData, user: string, statutLabel?: string)
 const EXTRA_CSS = `
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 6px}
 .kpi{border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px;background:#f8fafc;break-inside:avoid}
-.kpi b{display:block;font-size:17px;line-height:1.2;color:#1a6d8e;font-variant-numeric:tabular-nums}
+.kpi b{display:block;font-size:17px;line-height:1.2;color:#7048e8;font-variant-numeric:tabular-nums}
 .kpi span{font-size:10px;color:#64748b}
-.kpi.accent b{color:#e8782a}
+.kpi.accent b{color:#8cc61d}
 .dl{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 16px;margin:4px 0 8px;font-size:11px}
 .dl div{border-bottom:1px dashed #e2e8f0;padding:3px 0;display:flex;justify-content:space-between;gap:8px}
 .dl dt{color:#64748b}
 .dl dd{margin:0;font-weight:600;text-align:right}
-.note{margin:6px 0;padding:6px 10px;border-left:3px solid #e8782a;background:#fff7ed;font-size:11px}
+.note{margin:6px 0;padding:6px 10px;border-left:3px solid #8cc61d;background:#fff7ed;font-size:11px}
 .up{color:#047857}.down{color:#b91c1c}
 section.client h2{border-bottom:1px solid #e2e8f0;padding-bottom:3px}
 .totals{margin:6px 0 0;text-align:right;font-weight:600;font-size:11px}

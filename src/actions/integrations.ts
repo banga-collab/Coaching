@@ -38,9 +38,9 @@ export async function testWebhook(): Promise<IntegrationState> {
   const payload = {
     event: "test",
     sent_at: new Date().toISOString(),
-    source: "moovup-coach",
+    source: "gymora-coach",
     triggered_by: me.full_name || me.email,
-    data: { message: "Ceci est un test envoyé depuis Moov'Up Coach.", example_client: { full_name: "Client Exemple", phone: "0600000000", goal: "Perte de poids" } },
+    data: { message: "Ceci est un test envoyé depuis Gymora Coach.", example_client: { full_name: "Client Exemple", phone: "0600000000", goal: "Perte de poids" } },
   };
 
   if (DEMO) return { ok: "Mode démo : test simulé avec succès (HTTP 200), aucune requête réseau envoyée." };
@@ -48,7 +48,7 @@ export async function testWebhook(): Promise<IntegrationState> {
   try {
     const res = await fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "application/json", "User-Agent": "MoovUp-Coach-Webhook/1.0" },
+      headers: { "Content-Type": "application/json", "User-Agent": "Gymora-Coach-Webhook/1.0" },
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(10000),
       cache: "no-store",

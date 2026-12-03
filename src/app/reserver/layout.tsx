@@ -23,7 +23,7 @@ export default async function ReserverLayout({ children }: { children: React.Rea
               y={`${(i * 37) % 100}%`}
               width={6 + ((i * 7) % 12)}
               height={6 + ((i * 7) % 12)}
-              fill={i % 5 === 0 ? "#e8782a" : i % 3 === 0 ? "#3f8fae" : "rgba(255,255,255,.2)"}
+              fill={i % 5 === 0 ? "#8cc61d" : i % 3 === 0 ? "#9273f1" : "rgba(255,255,255,.2)"}
               transform={`rotate(${(i * 13) % 30})`}
             />
           ))}

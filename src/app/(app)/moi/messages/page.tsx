@@ -58,7 +58,7 @@ export default async function MyMessagesPage() {
           </span>
           <div className="min-w-0 flex-1">
             <p className="truncate font-display text-[15px] font-bold text-ink">{coachName}</p>
-            <p className="text-xs text-muted">Ton coach · Complexe Moov&apos;Up</p>
+            <p className="text-xs text-muted">Ton coach · Gymora Fitness Club</p>
           </div>
           <span className="hidden items-center gap-1.5 rounded-full bg-brand-50 px-2.5 py-1 text-[11px] font-semibold text-brand-600 sm:inline-flex">
             <ShieldCheck className="size-3.5" /> Conversation privée

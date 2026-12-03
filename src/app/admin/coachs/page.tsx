@@ -27,7 +27,7 @@ export default async function AdminCoachsPage({ searchParams }: { searchParams: 
         title="Coachs"
         subtitle={`${staff.length - inactive} actif${staff.length - inactive > 1 ? "s" : ""}${inactive ? ` · ${inactive} désactivé${inactive > 1 ? "s" : ""}` : ""} · séances réalisées en ${month.label}`}
         actions={
-          <Link href={nouveau ? "/admin/coachs" : "/admin/coachs?nouveau=1#nouveau"} className="inline-flex h-10 items-center gap-2 rounded-xl bg-[#e8782a] px-4 text-sm font-semibold text-white shadow-sm hover:brightness-95">
+          <Link href={nouveau ? "/admin/coachs" : "/admin/coachs?nouveau=1#nouveau"} className="inline-flex h-10 items-center gap-2 rounded-xl bg-[#8cc61d] px-4 text-sm font-semibold text-white shadow-sm hover:brightness-95">
             <Plus className="size-4" /> Nouveau coach
           </Link>
         }

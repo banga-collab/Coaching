@@ -10,6 +10,7 @@ import { ThemeToggle } from "@/components/shell/controls";
 import { BackButton } from "@/components/shell/back-button";
 import { signOut } from "@/app/(auth)/actions";
 import { ADMIN_NAV, COACH_APP_URL } from "./nav";
+import { PageTransition } from "@/components/shell/page-transition";
 
 /** Coque de l'espace admin : en-tête sombre, menu latéral (tiroir sur mobile). Indépendante de la coque coach. */
 export function AdminShell({ name, email, children }: { name: string; email: string; children: React.ReactNode }) {
@@ -40,7 +41,7 @@ export function AdminShell({ name, email, children }: { name: string; email: str
               on ? "bg-white/12 text-white ring-1 ring-white/15" : "text-[#b9d6e2] hover:bg-white/8 hover:text-white",
             )}
           >
-            <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg", on ? "bg-[#e8782a] text-white" : "bg-white/8 text-[#9cc6d7] group-hover:text-white")}>
+            <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg", on ? "bg-[#8cc61d] text-white" : "bg-white/8 text-[#9cc6d7] group-hover:text-white")}>
               <Icon className="size-4" />
             </span>
             <span className="min-w-0">
@@ -76,7 +77,7 @@ export function AdminShell({ name, email, children }: { name: string; email: str
   return (
     <div className="min-h-dvh bg-canvas">
       {/* En-tête sombre (couleurs fixes : ne s'inversent pas en mode sombre) */}
-      <header className="sticky top-0 z-30 flex print:hidden h-14 items-center gap-3 bg-[#0b2a37] px-4 text-white shadow-lg shadow-black/10 sm:px-6">
+      <header className="sticky top-0 z-30 flex print:hidden h-14 items-center gap-3 bg-[#2b1a61] px-4 text-white shadow-lg shadow-black/10 sm:px-6">
         <button
           type="button"
           onClick={() => setOpen(true)}
@@ -88,11 +89,11 @@ export function AdminShell({ name, email, children }: { name: string; email: str
         </button>
         <BackButton variant="dark" />
         <Link href="/admin" className="flex min-w-0 items-center gap-2.5">
-          <span className="grid size-8 place-items-center rounded-lg bg-[#e8782a]">
+          <span className="grid size-8 place-items-center rounded-lg bg-[#8cc61d]">
             <LockKeyhole className="size-4" />
           </span>
           <span className="truncate font-display text-[15px] font-extrabold tracking-tight">
-            Moov&apos;Up <span className="text-[#f5b183]">·</span> Administration
+            Gymora <span className="text-[#f5b183]">·</span> Administration
           </span>
         </Link>
         <span className="ms-auto hidden items-center gap-1.5 rounded-full bg-white/8 px-3 py-1 text-[11px] font-semibold text-[#b9d6e2] ring-1 ring-white/10 sm:inline-flex">
@@ -107,7 +108,7 @@ export function AdminShell({ name, email, children }: { name: string; email: str
       <div className="lg:flex">
         {/* Menu latéral (bureau) */}
         <aside className="hidden w-72 shrink-0 lg:block print:hidden">
-          <div className="sticky top-14 flex h-[calc(100dvh-3.5rem)] flex-col justify-between gap-6 overflow-y-auto bg-[#0f3a4b] p-4">
+          <div className="sticky top-14 flex h-[calc(100dvh-3.5rem)] flex-col justify-between gap-6 overflow-y-auto bg-[#3b2386] p-4">
             {nav}
             {footer}
           </div>
@@ -117,7 +118,7 @@ export function AdminShell({ name, email, children }: { name: string; email: str
         {open && (
           <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu admin">
             <button type="button" className="absolute inset-0 bg-black/50" aria-label="Fermer le menu" onClick={() => setOpen(false)} />
-            <div className="absolute inset-y-0 start-0 flex w-[min(20rem,86vw)] flex-col justify-between gap-6 overflow-y-auto bg-[#0f3a4b] p-4 shadow-2xl">
+            <div className="absolute inset-y-0 start-0 flex w-[min(20rem,86vw)] flex-col justify-between gap-6 overflow-y-auto bg-[#3b2386] p-4 shadow-2xl">
               <div>
                 <div className="mb-4 flex items-center justify-between">
                   <span className="font-display text-sm font-bold uppercase tracking-wider text-[#86aebf]">Administration</span>
@@ -133,7 +134,9 @@ export function AdminShell({ name, email, children }: { name: string; email: str
         )}
 
         <main className="min-w-0 flex-1 px-4 pb-16 pt-6 sm:px-6 lg:px-10 lg:pt-8">
-          <div className="mx-auto max-w-[1240px]">{children}</div>
+          <div className="mx-auto max-w-[1240px]">
+            <PageTransition>{children}</PageTransition>
+          </div>
         </main>
       </div>
     </div>

@@ -46,7 +46,7 @@ export function HealthTokenCard({ clientId, tokens, endpoint }: { clientId: stri
       <CardHeader title="Application mobile" subtitle="Synchronisation automatique de la montre (bientôt sur Android)" icon={<Smartphone className="size-4" />} />
       <div className="space-y-4 px-5 pb-5 text-sm">
         <p className="text-muted">
-          L&apos;application Moov&apos;Up pour Android lira Health Connect (Samsung Galaxy Watch, Wear OS, Fitbit…) et enverra chaque jour ton sommeil, tes pas et ta fréquence cardiaque. Crée un code d&apos;accès et colle-le dans l&apos;application.
+          L&apos;application Gymora pour Android lira Health Connect (Samsung Galaxy Watch, Wear OS, Fitbit…) et enverra chaque jour ton sommeil, tes pas et ta fréquence cardiaque. Crée un code d&apos;accès et colle-le dans l&apos;application.
         </p>
         <div className="flex flex-wrap gap-2">
           <Input value={label} onChange={(e) => setLabel(e.target.value)} placeholder="Nom de l'appareil (ex. Galaxy S24)" maxLength={40} className="h-10 min-w-0 flex-1 basis-48" />

@@ -75,7 +75,7 @@ export default async function ClientPage({ params, searchParams }: { params: Pro
         <div className="relative h-24 overflow-hidden bg-gradient-to-r from-brand-700 via-brand-500 to-brand-400">
           <svg className="absolute inset-y-0 right-0 h-full w-1/2 opacity-70" aria-hidden>
             {Array.from({ length: 18 }, (_, i) => (
-              <rect key={i} x={`${(i * 41) % 100}%`} y={`${(i * 29) % 90}%`} width={6 + (i % 4) * 3} height={6 + (i % 4) * 3} fill={i % 4 === 0 ? "#ec8a45" : "rgba(255,255,255,.22)"} transform={`rotate(${(i * 11) % 25})`} />
+              <rect key={i} x={`${(i * 41) % 100}%`} y={`${(i * 29) % 90}%`} width={6 + (i % 4) * 3} height={6 + (i % 4) * 3} fill={i % 4 === 0 ? "#a8e03b" : "rgba(255,255,255,.22)"} transform={`rotate(${(i * 11) % 25})`} />
             ))}
           </svg>
         </div>

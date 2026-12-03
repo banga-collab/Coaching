@@ -70,7 +70,7 @@ const addDay = (key: string, k: number) => {
   return x.toISOString().slice(0, 10);
 };
 const mondayOf = (key: string) => addDay(key, -((new Date(`${key}T12:00:00Z`).getUTCDay() + 6) % 7));
-/** Début (inclus) / fin (exclue) d'une période AAAA-MM-JJ en heure d'Agadir, en ISO UTC */
+/** Début (inclus) / fin (exclue) d'une période AAAA-MM-JJ en heure du Maroc, en ISO UTC */
 const isoStart = (day: string) => agadirToIso(day, "00:00");
 const isoEnd = (day: string) => agadirToIso(addDay(day, 1), "00:00");
 const pick = <T extends string>(v: string | null, allowed: readonly T[]) => (v && (allowed as readonly string[]).includes(v) ? (v as T) : null);

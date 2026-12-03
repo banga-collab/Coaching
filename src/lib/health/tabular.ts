@@ -399,7 +399,7 @@ export async function parseTabularFiles(files: File[], opts: { since: string; on
       const entries = await listZip(f);
       if (entries.some((e) => /\.db$/i.test(e.name)) && !entries.some((e) => /\.(csv|json)$/i.test(e.name))) {
         throw new Error(
-          "Cette archive Health Connect contient une base de données (.db) qui ne peut pas être lue dans le navigateur. Exportez plutôt vos données en CSV avec une application d'export, ou utilisez l'application mobile Moov'Up.",
+          "Cette archive Health Connect contient une base de données (.db) qui ne peut pas être lue dans le navigateur. Exportez plutôt vos données en CSV avec une application d'export, ou utilisez l'application mobile Gymora.",
         );
       }
       for (const e of entries) {

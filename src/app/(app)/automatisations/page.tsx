@@ -146,7 +146,7 @@ export default async function AutomationsPage() {
           <div className="min-w-0 flex-1">
             <h2 className="font-display text-base font-bold text-ink">Votre assistant de suivi, tous les matins</h2>
             <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted">
-              Chaque jour à 7 h (heure d&apos;Agadir), l&apos;application vérifie automatiquement vos clients et crée les{" "}
+              Chaque jour à 7 h (heure du Maroc), l&apos;application vérifie automatiquement vos clients et crée les{" "}
               <Link href="/taches" className="font-semibold text-brand-600 hover:underline">
                 tâches
               </Link>{" "}

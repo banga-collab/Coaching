@@ -304,7 +304,7 @@ function autoDraft(d: Data, f: Facts, intent: DraftIntent): string {
       return `Salut ${n} 💪\n\nJe voulais te dire que je vois tes efforts${f.rate !== null && f.rate >= 70 ? ` : ${f.done.length} séances sur les ${f.past.length} dernières, c'est solide` : ""}. ${win ? `Déjà ${win}, ` : ""}continue comme ça, chaque séance te rapproche de ton objectif${d.client.goal ? ` (${d.client.goal.toLowerCase()})` : ""}.\n\n${when ? `On se voit ${when} !` : "On cale ta prochaine séance ?"}`;
     case "rappel":
       return when
-        ? `Bonjour ${n} 👋\n\nPetit rappel : ta séance${d.next ? ` « ${d.next.type} »` : ""} est prévue ${when} au Complexe Moov'Up.\nPense à ta bouteille d'eau et ta serviette. À tout à l'heure !`
+        ? `Bonjour ${n} 👋\n\nPetit rappel : ta séance${d.next ? ` « ${d.next.type} »` : ""} est prévue ${when} au Gymora Fitness Club.\nPense à ta bouteille d'eau et ta serviette. À tout à l'heure !`
         : `Bonjour ${n} 👋\n\nTu n'as pas encore de séance planifiée cette semaine. Quel créneau t'arrangerait ? Je te le réserve.`;
     case "felicitations":
       return `Bravo ${n} 🎉\n\n${win ? `${win[0]!.toUpperCase()}${win.slice(1)} : ` : ""}c'est le résultat de ton travail et de ta régularité. Je suis fier de ta progression !\n\nOn continue sur cette lancée${when ? `, rendez-vous ${when}` : ""} 💪`;
@@ -329,7 +329,7 @@ function autoAnswer(d: Data, f: Facts, q: string): string {
 }
 
 /* ===================== Claude ===================== */
-const SYSTEM = `Tu es l'assistant des coachs du Complexe Moov'Up Sports (salle de sport à Agadir, Maroc).
+const SYSTEM = `Tu es l'assistant des coachs du Gymora Fitness Club (salle de sport au Maroc).
 Tu aides un coach sportif à suivre ses adhérents à partir des données fournies.
 Règles :
 - Réponds en français, de façon concise, concrète et actionnable.

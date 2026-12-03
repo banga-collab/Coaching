@@ -1,7 +1,7 @@
 /**
  * « PDF » : page HTML autonome et imprimable (A4), qui lance l'impression à l'ouverture.
  * L'utilisateur choisit « Enregistrer en PDF » dans la boîte d'impression du navigateur.
- * En-tête Moov'Up (logo, titre, exporté par, date, filtres), tableaux zébrés dont l'en-tête
+ * En-tête Gymora (logo, titre, exporté par, date, filtres), tableaux zébrés dont l'en-tête
  * se répète à chaque page (thead), pied de page avec numéros de page.
  */
 import { BRAND, BRAND_COLOR, ACCENT_COLOR, byLine, cellText, esc, titleLine, type Cell, type ExportMeta } from "./common";
@@ -39,7 +39,7 @@ export function tableHtml(t: PrintTable) {
   return `${head}<table class="grid"><thead><tr>${th}</tr></thead><tbody>${body}</tbody></table>`;
 }
 
-/** Bloc d'en-tête Moov'Up (logo + titre + exporté par + filtres). */
+/** Bloc d'en-tête Gymora (logo + titre + exporté par + filtres). */
 export function headerHtml(meta: ExportMeta, logo: string, opts: { kicker?: string; heading?: string; lines?: string[] } = {}) {
   const filters = meta.filters?.length ? `<div class="chips">${meta.filters.map((f) => `<span>${esc(f)}</span>`).join("")}</div>` : "";
   const lines = (opts.lines ?? []).map((l) => `<p class="by">${esc(l)}</p>`).join("");

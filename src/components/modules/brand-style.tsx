@@ -17,7 +17,7 @@ export async function BrandStyle() {
     <>
       <BrandColors />
       <ServiceWorkerRegister />
-      <InstallPrompt appName={s.app_name.replace(/\s*Coach$/i, "") || "Moov'Up"} />
+      <InstallPrompt appName={s.app_name.replace(/\s*Coach$/i, "") || "Gymora"} />
     </>
   );
 }

@@ -1,5 +1,5 @@
 -- =============================================================
--- Moov'Up Coach · V5 · Planning de l'équipe
+-- Gymora Coach · V5 · Planning de l'équipe
 -- Disponibilités des coachs, congés, cycle des séances
 -- (affectation → acceptation / refus / report → démarrée → terminée).
 --

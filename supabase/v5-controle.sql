@@ -1,5 +1,5 @@
 -- =============================================================
--- Moov'Up Coach · V5 · Contrôle à distance (Moov'Up Lady)
+-- Gymora Coach · V5 · Contrôle à distance (Gymora Lady)
 -- La direction ne peut pas entrer dans l'espace 100 % femmes : le contrôle des coachs
 -- se fait par trois preuves que la coach ne peut pas fabriquer seule :
 --   1. le POINTAGE (arrivée / départ) avec le code QR qui change toutes les 30 s
@@ -34,7 +34,7 @@ drop trigger if exists profiles_guard_espace on profiles;
 create trigger profiles_guard_espace before update of espace on profiles
   for each row execute function public.guard_profile_espace();
 
--- ---------- 2. Moov'Up Lady : jamais d'adhérent homme chez une coach Lady ----------
+-- ---------- 2. Gymora Lady : jamais d'adhérent homme chez une coach Lady ----------
 create or replace function public.coach_is_lady(p_coach uuid) returns boolean
 language sql stable security definer set search_path = public as $$
   select exists (select 1 from profiles p where p.id = p_coach and p.espace = 'lady');

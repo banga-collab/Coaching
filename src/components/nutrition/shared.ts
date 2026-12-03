@@ -1,7 +1,7 @@
 /** Constantes et calculs partagés du module Nutrition (utilisables côté serveur et client). */
 import type { Food, Meal, MealItem, MealPlan } from "@/lib/types";
 
-export const MACRO_COLORS = { kcal: "#e8782a", protein: "#1a6d8e", carbs: "#f2a93b", fat: "#14a38b" } as const;
+export const MACRO_COLORS = { kcal: "#8cc61d", protein: "#7048e8", carbs: "#f2a93b", fat: "#14a38b" } as const;
 export const MACRO_LABELS = { protein: "Protéines", carbs: "Glucides", fat: "Lipides" } as const;
 
 export const FOOD_CATEGORIES = [

@@ -4,7 +4,7 @@ import { BrandColors } from "@/components/modules/brand-style";
 import { AdminShell } from "@/components/admin/admin-shell";
 
 export const metadata: Metadata = {
-  title: { default: "Administration", template: "%s · Admin Moov'Up" },
+  title: { default: "Administration", template: "%s · Admin Gymora" },
   robots: { index: false, follow: false },
 };
 

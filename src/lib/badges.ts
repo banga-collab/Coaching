@@ -12,14 +12,14 @@ export interface BadgeDef {
 }
 
 export const BADGES: BadgeDef[] = [
-  { code: "premiere_seance", label: "Première séance", description: "Réalise ta toute première séance ou ton premier passage.", icon: "Sparkles", color: "#1a6d8e" },
+  { code: "premiere_seance", label: "Première séance", description: "Réalise ta toute première séance ou ton premier passage.", icon: "Sparkles", color: "#7048e8" },
   { code: "dix_seances", label: "10 séances", description: "Cumule 10 séances ou passages à la salle.", icon: "Dumbbell", color: "#0ea5e9" },
   { code: "cinquante_seances", label: "50 séances", description: "Cumule 50 séances ou passages à la salle.", icon: "Medal", color: "#8b5cf6" },
   { code: "cent_seances", label: "100 séances", description: "Cumule 100 séances : légende du Complexe !", icon: "Crown", color: "#eab308" },
   { code: "regulier_4", label: "4 semaines d'affilée", description: "Viens au moins une fois par semaine, 4 semaines de suite.", icon: "CalendarCheck", color: "#10b981" },
   { code: "moins_5kg", label: "−5 kg", description: "Perds 5 kg par rapport à ta première pesée.", icon: "TrendingDown", color: "#14b8a6" },
   { code: "moins_10kg", label: "−10 kg", description: "Perds 10 kg par rapport à ta première pesée.", icon: "Flame", color: "#ef4444" },
-  { code: "record_squat", label: "Record squat", description: "Bats ton meilleur squat lors d'une mesure.", icon: "Zap", color: "#e8782a" },
+  { code: "record_squat", label: "Record squat", description: "Bats ton meilleur squat lors d'une mesure.", icon: "Zap", color: "#8cc61d" },
   { code: "objectif_atteint", label: "Objectif atteint", description: "Atteins un objectif fixé avec ton coach.", icon: "Target", color: "#22c55e" },
   { code: "defi_gagne", label: "Défi gagné", description: "Termine 1er d'un défi du mois.", icon: "Trophy", color: "#f59e0b" },
   { code: "leve_tot", label: "Lève-tôt", description: "Fais 5 passages à la salle avant 8 h du matin.", icon: "Sunrise", color: "#f97316" },
@@ -93,7 +93,7 @@ export async function computeBadges(supabase: SupabaseClient, clientId: string):
 
   if (((go ?? []) as Pick<Goal, "status">[]).length) earned.add("objectif_atteint");
 
-  // Lève-tôt : 5 passages avant 8 h (heure d'Agadir)
+  // Lève-tôt : 5 passages avant 8 h (heure du Maroc)
   if (checkins.filter((x) => isoToAgadir(x.checked_at).time < "08:00").length >= 5) earned.add("leve_tot");
 
   // Défi gagné : 1er d'un défi terminé

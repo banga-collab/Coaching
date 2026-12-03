@@ -41,7 +41,7 @@ export default async function AuthLayout({ children }: { children: React.ReactNo
             })}
           </ul>
         </div>
-        <p className="relative text-xs text-brand-200/70">© {new Date().getFullYear()} Complexe Moov&apos;Up Sports</p>
+        <p className="relative text-xs text-brand-200/70">© {new Date().getFullYear()} Gymora Fitness Club</p>
       </aside>
 
       {/* Formulaire */}
@@ -51,7 +51,7 @@ export default async function AuthLayout({ children }: { children: React.ReactNo
           <LangSwitcher />
         </div>
         <div className="w-full max-w-[400px] animate-fade-up">
-          <Image src="/logo.png" alt="Complexe Moov'Up Sports" width={473} height={136} priority className="mx-auto mb-10 h-auto w-56" />
+          <Image src="/logo.png" alt="Gymora Fitness Club" width={473} height={136} priority className="mx-auto mb-10 h-auto w-56" />
           {children}
         </div>
       </main>
@@ -65,7 +65,7 @@ function Pixels() {
     const x = (i * 53) % 100;
     const y = (i * 37) % 100;
     const s = 6 + ((i * 7) % 14);
-    const c = i % 5 === 0 ? "#e8782a" : i % 3 === 0 ? "#3f8fae" : "rgba(255,255,255,.18)";
+    const c = i % 5 === 0 ? "#8cc61d" : i % 3 === 0 ? "#9273f1" : "rgba(255,255,255,.18)";
     return <rect key={i} x={`${x}%`} y={`${y}%`} width={s} height={s} fill={c} opacity={0.55} transform={`rotate(${(i * 13) % 30})`} />;
   });
   return (

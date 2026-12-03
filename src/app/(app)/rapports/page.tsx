@@ -21,7 +21,7 @@ export default async function ReportsPage({ searchParams }: { searchParams: Prom
     <>
       <PageHeader
         title="Rapports clients"
-        subtitle="Progression, santé, séances et présence sur une période — en PDF ou Excel, avec l'en-tête Moov'Up."
+        subtitle="Progression, santé, séances et présence sur une période — en PDF ou Excel, avec l'en-tête Gymora."
       />
       <ReportBuilder clients={clients} preselected={preselected} />
     </>

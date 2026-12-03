@@ -7,7 +7,7 @@ export async function QrCode({ value, className, label }: { value: string; class
     type: "svg",
     margin: 1,
     errorCorrectionLevel: "M",
-    color: { dark: "#12495f", light: "#ffffff" },
+    color: { dark: "#4a29aa", light: "#ffffff" },
   });
   return (
     <div

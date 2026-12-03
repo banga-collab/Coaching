@@ -35,7 +35,7 @@ export default async function SessionsPage({ searchParams }: { searchParams: Pro
   // Head coach et admin voient toutes les séances ; un coach seulement les siennes
   const isAdmin = isManager(me.role);
   const offset = Number(semaine ?? 0) || 0;
-  // Semaine calculée à l'heure d'Agadir (indépendante du fuseau du serveur)
+  // Semaine calculée à l'heure du Maroc (indépendante du fuseau du serveur)
   const todayKey = dayKey(new Date());
   const monday = shiftDate(mondayOf(todayKey), offset * 7);
   const dayKeys = Array.from({ length: 7 }, (_, i) => shiftDate(monday, i));

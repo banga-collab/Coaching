@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Borne de pointage", robots: { index: false, follow: false } };
 
 /**
- * Borne de pointage : tablette posée à l'accueil (Moov'Up Lady ou salle mixte), écran toujours allumé.
+ * Borne de pointage : tablette posée à l'accueil (Gymora Lady ou salle mixte), écran toujours allumé.
  * Affiche un QR code et un code à 6 chiffres qui changent toutes les 30 secondes.
  * Page publique protégée par la clé de la borne (?k=…) donnée dans Admin → Contrôle à distance.
  */

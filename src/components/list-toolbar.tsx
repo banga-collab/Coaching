@@ -11,7 +11,7 @@ import { ExportMenu } from "./export-menu";
  * Barre d'une page de liste, synchronisée avec l'URL (le filtrage se fait côté serveur via `searchParams`) :
  * - recherche instantanée (300 ms) dans le paramètre `param` (défaut `q`)
  * - tous les filtres regroupés dans un seul bouton « Filtres » (panneau déroulant), filtres actifs en puces
- * - bouton « Exporter » (Excel / PDF / CSV avec en-tête Moov'Up) si `exportKind` est fourni
+ * - bouton « Exporter » (Excel / PDF / CSV avec en-tête Gymora) si `exportKind` est fourni
  * Les autres paramètres de l'URL (ex. `semaine`) sont conservés.
  */
 export type FilterOption = { value: string; label: string; count?: number };

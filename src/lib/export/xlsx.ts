@@ -1,6 +1,6 @@
 /**
  * Génération d'un vrai classeur Excel (.xlsx, Office Open XML) sans dépendance.
- * Chaque feuille commence par l'en-tête Moov'Up : titre, « Exporté par … le … », filtres,
+ * Chaque feuille commence par l'en-tête Gymora : titre, « Exporté par … le … », filtres,
  * ligne vide, puis l'en-tête de colonnes (gras, figé, filtre automatique) et les données.
  */
 import { BRAND, byLine, type Cell, type ExportMeta } from "./common";

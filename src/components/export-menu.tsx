@@ -7,7 +7,7 @@ import { useT } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 
 /**
- * Bouton « Exporter » : Excel (.xlsx), PDF (page imprimable) ou CSV, avec l'en-tête Moov'Up
+ * Bouton « Exporter » : Excel (.xlsx), PDF (page imprimable) ou CSV, avec l'en-tête Gymora
  * (logo, titre, qui a exporté, date). Reprend les filtres affichés (paramètres de l'URL).
  * Les fichiers sont produits par /api/export/[kind]?format=xlsx|pdf|csv.
  */

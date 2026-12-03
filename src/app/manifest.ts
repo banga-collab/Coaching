@@ -15,7 +15,7 @@ function screenshots(): NonNullable<MetadataRoute.Manifest["screenshots"]> {
       .sort()
       .map((f) => {
         const wide = f.toLowerCase().startsWith("large");
-        return { src: `/screenshots/${f}`, sizes: wide ? "1920x1080" : "1080x1920", type: "image/png", form_factor: wide ? "wide" : "narrow", label: "Moov'Up Coach" };
+        return { src: `/screenshots/${f}`, sizes: wide ? "1920x1080" : "1080x1920", type: "image/png", form_factor: wide ? "wide" : "narrow", label: "Gymora Coach" };
       });
   } catch {
     return [];
@@ -29,8 +29,8 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
     name: DEFAULT_SETTINGS.app_name,
-    short_name: "Moov'Up Coach",
-    description: "Suivi des séances, de la progression, des bilans et de la santé connectée — Complexe Moov'Up Sports Agadir",
+    short_name: "Gymora Coach",
+    description: "Suivi des séances, de la progression, des bilans et de la santé connectée — Gymora Fitness Club",
     lang: "fr",
     dir: "ltr",
     start_url: "/",
@@ -38,7 +38,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     display_override: ["standalone", "minimal-ui"],
     orientation: "portrait",
-    theme_color: "#1a6d8e",
+    theme_color: "#7048e8",
     background_color: "#f4f6f8",
     categories: ["health", "fitness", "sports", "lifestyle"],
     prefer_related_applications: false,

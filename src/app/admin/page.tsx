@@ -48,7 +48,7 @@ export default async function CeoPage({ searchParams }: { searchParams: Promise<
       {/* En-tête + période */}
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent-600">Vue CEO · Moov&apos;Up Coaching</p>
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent-600">Vue CEO · Gymora Coaching</p>
           <h1 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-ink sm:text-[28px]">{period.cur.label}</h1>
           <p className="mt-1 text-sm text-muted">
             Ventes, clients et séances · comparaison {period.compareLabel} · mis à jour le {fmtDate(d.generatedAt, { day: "numeric", month: "long" })} à {fmtTime(d.generatedAt)}

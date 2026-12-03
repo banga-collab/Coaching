@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <main className="grid min-h-dvh place-items-center bg-canvas px-5">
       <div className="w-full max-w-md animate-fade-up text-center">
-        <Image src="/logo.png" alt="Complexe Moov'Up Sports" width={473} height={136} className="mx-auto h-auto w-44" />
+        <Image src="/logo.png" alt="Gymora Fitness Club" width={473} height={136} className="mx-auto h-auto w-44" />
         <div className="mx-auto mt-10 grid size-16 place-items-center rounded-2xl bg-accent-50 text-accent-500">
           <Compass className="size-8" />
         </div>

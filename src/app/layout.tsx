@@ -11,13 +11,13 @@ const montserrat = Montserrat({ variable: "--font-montserrat", subsets: ["latin"
 const arabic = Noto_Sans_Arabic({ variable: "--font-arabic", subsets: ["arabic"], preload: false, display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "Moov'Up Coach", template: "%s · Moov'Up Coach" },
-  description: "Suivi des séances, progression et bilans de santé — Complexe Moov'Up Sports Agadir",
+  title: { default: "Gymora Coach", template: "%s · Gymora Coach" },
+  description: "Suivi des séances, progression et bilans de santé — Gymora Fitness Club",
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#1a6d8e" },
+    { media: "(prefers-color-scheme: light)", color: "#7048e8" },
     { media: "(prefers-color-scheme: dark)", color: "#0e1116" },
   ],
   width: "device-width",

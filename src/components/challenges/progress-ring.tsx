@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /** Anneau de progression SVG (0–100) */
-export function ProgressRing({ pct, size = 112, stroke = 10, color = "#e8782a", track = "#f1f5f9", children }: { pct: number; size?: number; stroke?: number; color?: string; track?: string; children?: ReactNode }) {
+export function ProgressRing({ pct, size = 112, stroke = 10, color = "#8cc61d", track = "#f1f5f9", children }: { pct: number; size?: number; stroke?: number; color?: string; track?: string; children?: ReactNode }) {
   const r = (size - stroke) / 2;
   const circ = 2 * Math.PI * r;
   const p = Math.max(0, Math.min(100, pct));

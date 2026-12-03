@@ -123,7 +123,7 @@ export function HealthForm({ clientId, kind, mode, cancelHref }: { clientId: str
           <input type="checkbox" name="consent" defaultChecked={mode === "client"} required className="mt-0.5 size-4 accent-brand-500" />
           <span>
             <ShieldCheck className="mr-1 inline size-4 -translate-y-px" />
-            {mode === "client" ? "J'accepte" : "Le client accepte"} que ces données de santé soient conservées par le Complexe Moov&apos;Up Sports, uniquement pour le suivi sportif (loi 09-08). Elles ne remplacent pas un avis médical.
+            {mode === "client" ? "J'accepte" : "Le client accepte"} que ces données de santé soient conservées par le Gymora Fitness Club, uniquement pour le suivi sportif (loi 09-08). Elles ne remplacent pas un avis médical.
           </span>
         </label>
       </Card>

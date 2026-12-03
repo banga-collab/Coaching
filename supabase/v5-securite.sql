@@ -1,5 +1,5 @@
 -- =============================================================
--- Moov'Up Coach — V5 : sécurité (rôles, liens profil ↔ données, règles de la base)
+-- Gymora Coach — V5 : sécurité (rôles, liens profil ↔ données, règles de la base)
 --
 -- ORDRE D'EXÉCUTION (éditeur SQL Supabase) :
 --   schema.sql → v5-roles.sql → v5-planning.sql → v5-planning-2.sql → v5-bilan.sql

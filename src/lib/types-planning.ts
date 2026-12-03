@@ -1,6 +1,6 @@
 /* Types du module planning (V5). */
 
-/** Créneau hebdomadaire de disponibilité d'un coach (heure d'Agadir). */
+/** Créneau hebdomadaire de disponibilité d'un coach (heure du Maroc). */
 export interface CoachAvailability {
   id: string;
   coach_id: string;

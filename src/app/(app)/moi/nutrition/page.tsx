@@ -159,7 +159,7 @@ export default async function MyNutritionPage({ searchParams }: { searchParams: 
           <NoPlan />
         ))}
 
-      {vue === "courses" && (plan ? <ShoppingList storageKey={`moovup-courses-${plan.id}`} items={shoppingItems(plan, foods)} planName={plan.name} /> : <NoPlan />)}
+      {vue === "courses" && (plan ? <ShoppingList storageKey={`gymora-courses-${plan.id}`} items={shoppingItems(plan, foods)} planName={plan.name} /> : <NoPlan />)}
     </div>
   );
 }

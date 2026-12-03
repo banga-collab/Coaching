@@ -54,7 +54,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
   const { data: settings } = await supabase.from("settings").select("*").eq("id", 1).maybeSingle();
   const expected = (settings as { calendar_token?: string; brand_name?: string } | null)?.calendar_token;
   if (!expected || !token || token !== expected) return text("Lien de calendrier invalide.", 404);
-  const brand = (settings as { brand_name?: string }).brand_name || "Moov'Up";
+  const brand = (settings as { brand_name?: string }).brand_name || "Gymora";
 
   const now = Date.now();
   const from = new Date(now - 30 * 86400000).toISOString();
@@ -67,12 +67,12 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
   const clients = new Map(((cData ?? []) as Client[]).map((c) => [c.id, c.full_name]));
   const coaches = new Map(((pData ?? []) as Profile[]).map((p) => [p.id, p.full_name]));
   const stamp = icsDate(new Date());
-  const host = "moovup-coach";
+  const host = "gymora-coach";
 
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    `PRODID:-//${esc(brand)}//Moov'Up Coach//FR`,
+    `PRODID:-//${esc(brand)}//Gymora Coach//FR`,
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     `X-WR-CALNAME:${esc(`${brand} – Séances`)}`,
@@ -106,7 +106,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
   return new NextResponse(lines.map(fold).join("\r\n") + "\r\n", {
     headers: {
       "Content-Type": "text/calendar; charset=utf-8",
-      "Content-Disposition": 'inline; filename="moovup-seances.ics"',
+      "Content-Disposition": 'inline; filename="gymora-seances.ics"',
       "Cache-Control": "no-store",
     },
   });

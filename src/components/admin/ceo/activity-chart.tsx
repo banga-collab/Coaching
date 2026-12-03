@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils";
 type Row = { label: string; realisee: number; absent: number; annulee: number };
 
 const SERIES = [
-  { key: "realisee", label: "Réalisées", color: "#1a6d8e" },
-  { key: "absent", label: "Absences", color: "#e8782a" },
+  { key: "realisee", label: "Réalisées", color: "#7048e8" },
+  { key: "absent", label: "Absences", color: "#8cc61d" },
   { key: "annulee", label: "Annulées / refusées", color: "#94a3b8" },
 ] as const;
 

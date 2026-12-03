@@ -1,5 +1,5 @@
 -- =============================================================
--- Moov'Up Coach — schéma de base de données (Supabase / Postgres)
+-- Gymora Coach — schéma de base de données (Supabase / Postgres)
 -- À exécuter une fois dans Supabase > SQL Editor > New query.
 -- =============================================================
 
@@ -327,8 +327,8 @@ create table if not exists settings (
   id              int primary key default 1 check (id = 1),
   brand_name      text not null default 'Complexe Moov''Up Sports',
   app_name        text not null default 'Moov''Up Coach',
-  primary_color   text not null default '#1a6d8e',
-  accent_color    text not null default '#e8782a',
+  primary_color   text not null default '#7048e8',
+  accent_color    text not null default '#8cc61d',
   logo_url        text,
   phone           text,
   whatsapp        text,

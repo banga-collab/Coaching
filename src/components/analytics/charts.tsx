@@ -16,8 +16,8 @@ import {
   YAxis,
 } from "recharts";
 
-const BRAND = "#1a6d8e";
-const ACCENT = "#e8782a";
+const BRAND = "#7048e8";
+const ACCENT = "#8cc61d";
 const AXIS = { fontSize: 12, fill: "#66727e" };
 const nf = new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 1 });
 

@@ -14,7 +14,7 @@ const VALID_WINDOWS = 4; // code accepté pendant ~2 minutes (lecture, saisie, r
 function secret(): string | null {
   const s = process.env.POINTAGE_SECRET || process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (s) return s;
-  return process.env.NEXT_PUBLIC_DEMO === "1" ? "moovup-demo-pointage" : null;
+  return process.env.NEXT_PUBLIC_DEMO === "1" ? "gymora-demo-pointage" : null;
 }
 export const pointageReady = () => !!secret();
 

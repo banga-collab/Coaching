@@ -24,7 +24,7 @@ export interface Profile {
   /** Ancienne colonne (commissions) : plus utilisée par l'app coaching */
   sales_pct?: number | null;
   specialties?: string[] | null;
-  /** Espace de travail : « mixte » (par défaut) ou « lady » (Moov'Up Lady, 100 % femmes) */
+  /** Espace de travail : « mixte » (par défaut) ou « lady » (Gymora Lady, 100 % femmes) */
   espace?: Espace | null;
 }
 

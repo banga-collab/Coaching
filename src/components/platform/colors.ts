@@ -1,7 +1,7 @@
 /** Génère des nuances de couleur (mélange avec blanc / noir) à partir d'un hexadécimal. */
 
-export const DEFAULT_PRIMARY = "#1a6d8e";
-export const DEFAULT_ACCENT = "#e8782a";
+export const DEFAULT_PRIMARY = "#7048e8";
+export const DEFAULT_ACCENT = "#8cc61d";
 
 export function isHex(v: string | null | undefined): v is string {
   return !!v && /^#[0-9a-f]{6}$/i.test(v.trim());
@@ -49,5 +49,5 @@ export function brandCss(primary: string, accent: string) {
 export function readableOn(hex: string) {
   if (!isHex(hex)) return "#ffffff";
   const [r, g, b] = toRgb(hex);
-  return (r * 299 + g * 587 + b * 114) / 1000 > 165 ? "#16212b" : "#ffffff";
+  return (r * 299 + g * 587 + b * 114) / 1000 > 165 ? "#1b1530" : "#ffffff";
 }

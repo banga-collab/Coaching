@@ -67,7 +67,7 @@ export function CoachForm({
           <Input name="full_name" required defaultValue={coach?.full_name ?? ""} placeholder="Ex. Anas Ouazzani" />
         </Field>
         <Field label="E-mail" hint={edit ? "L'e-mail de connexion ne se modifie pas ici." : undefined}>
-          <Input name="email" type="email" required={!edit} disabled={edit} defaultValue={coach?.email ?? ""} placeholder="prenom@moovup.ma" />
+          <Input name="email" type="email" required={!edit} disabled={edit} defaultValue={coach?.email ?? ""} placeholder="prenom@gymora.app" />
         </Field>
         <Field label="Téléphone">
           <Input name="phone" type="tel" defaultValue={coach?.phone ?? ""} placeholder="06 00 00 00 00" />
@@ -89,10 +89,10 @@ export function CoachForm({
             </Select>
           )}
         </Field>
-        <Field label="Espace" hint="Moov'Up Lady : coachs femmes, clientes femmes uniquement, suivi dans Contrôle à distance.">
+        <Field label="Espace" hint="Gymora Lady : coachs femmes, clientes femmes uniquement, suivi dans Contrôle à distance.">
           <Select name="espace" defaultValue={coach?.espace ?? "mixte"}>
-            <option value="mixte">Moov&apos;Up (mixte)</option>
-            <option value="lady">Moov&apos;Up Lady (100 % femmes)</option>
+            <option value="mixte">Gymora (mixte)</option>
+            <option value="lady">Gymora Lady (100 % femmes)</option>
           </Select>
         </Field>
         <Field label="Spécialités" hint="Séparées par des virgules">

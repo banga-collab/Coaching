@@ -18,7 +18,7 @@ export default async function AdminAccessPage() {
   await requireAdmin();
   return (
     <>
-      <PageHeader title="Accès & rôles" subtitle="Qui voit quoi dans Moov'Up. Les règles sont appliquées côté serveur (pages, actions) et en base (RLS), pas seulement masquées dans le menu." />
+      <PageHeader title="Accès & rôles" subtitle="Qui voit quoi dans Gymora. Les règles sont appliquées côté serveur (pages, actions) et en base (RLS), pas seulement masquées dans le menu." />
 
       <Card className="overflow-hidden">
         <CardHeader title="Matrice des accès" subtitle="Rôles × fonctionnalités" icon={<KeyRound className="size-4" />} />
@@ -73,10 +73,10 @@ export default async function AdminAccessPage() {
         </Card>
         <Card className="p-5">
           <h3 className="flex items-center gap-2 font-display text-[15px] font-bold">
-            <Terminal className="size-4 text-[#e8782a]" /> En ligne de commande
+            <Terminal className="size-4 text-[#8cc61d]" /> En ligne de commande
           </h3>
           <p className="mt-1 text-sm text-muted">Serveur lancé en mode démo (NEXT_PUBLIC_DEMO=1), puis :</p>
-          <pre className="mt-3 overflow-x-auto rounded-xl bg-[#0b2a37] px-4 py-3 font-mono text-xs text-[#d2e9f2]">node scripts/test-acces.mjs http://localhost:3100</pre>
+          <pre className="mt-3 overflow-x-auto rounded-xl bg-[#2b1a61] px-4 py-3 font-mono text-xs text-[#e7e0fc]">node scripts/test-acces.mjs http://localhost:3100</pre>
           <p className="mt-2 text-xs text-muted">Affiche un tableau PASS / FAIL et sort avec le code 1 en cas d&apos;échec (utilisable en CI).</p>
           <ul className="mt-4 space-y-1.5 text-xs">
             {ROUTE_EXPECTATIONS.map((r) => (

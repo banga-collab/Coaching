@@ -51,7 +51,7 @@ export function ShoppingList({ storageKey, items, planName }: { storageKey: stri
       const left = g.items.filter((i) => !checked.has(i.key));
       return left.length ? [`*${g.category}*`, ...left.map((i) => `• ${i.name} : ${i.amount}`), ""] : [];
     }),
-    "Généré avec Moov'Up Coach 💪",
+    "Généré avec Gymora Coach 💪",
   ].join("\n");
   const wa = `https://wa.me/?text=${encodeURIComponent(text)}`;
 

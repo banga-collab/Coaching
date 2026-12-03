@@ -60,7 +60,7 @@ export default async function IntegrationsPage() {
 
   return (
     <>
-      <PageHeader title="Intégrations" subtitle="Connecte Moov'Up Coach à tes outils : agenda, tableurs, automatisations." />
+      <PageHeader title="Intégrations" subtitle="Connecte Gymora Coach à tes outils : agenda, tableurs, automatisations." />
 
       {/* Calendrier */}
       <Card>
@@ -180,11 +180,11 @@ export default async function IntegrationsPage() {
           <p className="text-xs text-muted">L&apos;envoi automatique (API WhatsApp Business) nécessite un compte Meta Business vérifié : bientôt disponible.</p>
         </InfoCard>
         <InfoCard icon={<CalendarClock className="size-4" />} title="Google Agenda bidirectionnel" status={<Badge tone="amber">Bientôt</Badge>}>
-          <p>Créer ou déplacer une séance depuis Google Agenda et la retrouver dans Moov&apos;Up Coach.</p>
+          <p>Créer ou déplacer une séance depuis Google Agenda et la retrouver dans Gymora Coach.</p>
           <p className="text-xs text-muted">Aujourd&apos;hui, l&apos;abonnement iCal ci-dessus affiche les séances en lecture seule dans n&apos;importe quel agenda.</p>
         </InfoCard>
         <InfoCard icon={<Smartphone className="size-4" />} title="Application mobile" status={<Badge tone="green" dot>Disponible</Badge>}>
-          <p>Moov&apos;Up Coach s&apos;installe comme une application (PWA), pour les coachs comme pour les clients.</p>
+          <p>Gymora Coach s&apos;installe comme une application (PWA), pour les coachs comme pour les clients.</p>
           <Link href="#pwa" className="inline-flex text-sm font-semibold text-brand-600 hover:text-brand-700">
             Voir comment l&apos;installer
           </Link>
